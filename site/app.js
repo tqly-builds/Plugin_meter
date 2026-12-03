@@ -43,9 +43,8 @@ function status(fresh) {
 const nameOf = (pack, skill) => (pack.namespace ? `${pack.namespace}:${skill}` : `/${skill}`);
 
 function stars(n) {
-  const on = '★'.repeat(n);
-  const off = '★'.repeat(5 - n);
-  return `<span class="stars" role="img" aria-label="${n} out of 5 stars">${on}<span class="off">${off}</span></span>`;
+  const segs = [1, 2, 3, 4, 5].map((i) => `<i class="${i <= n ? 'on' : ''}"></i>`).join('');
+  return `<span class="meter" role="img" aria-label="${n} out of 5">${segs}</span><span class="score" aria-hidden="true">${n}<small>/5</small></span>`;
 }
 
 function deltaTag(cell) {
@@ -69,15 +68,34 @@ function freshnessLine(fresh) {
 
 // ---------- views ----------
 
+function winCounts(state) {
+  const counts = Object.fromEntries(state.packs.map((p) => [p.id, 0]));
+  if (!state.ratings) return null;
+  for (const u of state.useCases) {
+    const cells = state.ratings.ratings[u.id];
+    if (!cells) continue;
+    const max = Math.max(...state.packs.map((p) => cells[p.id]?.stars ?? 0));
+    if (max === 0) continue;
+    for (const p of state.packs) if (cells[p.id]?.stars === max) counts[p.id]++;
+  }
+  return counts;
+}
+
 function packStrip(state) {
+  const wins = winCounts(state);
+  const total = state.useCases.length;
   const cards = state.packs
     .map((p) => {
       const f = state.fresh?.packs?.[p.id];
+      const w = wins
+        ? `<div class="wins"><div class="label"><span>Best (or tied) at</span><b>${wins[p.id]} of ${total}</b></div><div class="bar"><i style="width:${Math.round((wins[p.id] / total) * 100)}%"></i></div></div>`
+        : '';
       return `<li class="pack-card" style="--pc:${esc(p.color)}">
         <h3><a href="#/pack/${esc(p.id)}">${esc(p.name)}</a> ${badge(f)}</h3>
-        <p class="muted">${esc(p.tagline)}</p>
+        <p class="tag">${esc(p.tagline)}</p>
         ${freshnessLine(f)}
-        <p class="muted">${f ? `${f.stars.toLocaleString()} stars · ${esc(f.license ?? 'no license')}` : ''}${f?.lastRelease ? ` · release ${esc(f.lastRelease.tag)}` : ''}</p>
+        <p class="muted">${f ? `${f.stars.toLocaleString()} stars · ${esc(f.license ?? 'license not detected')}` : ''}${f?.lastRelease ? ` · release ${esc(f.lastRelease.tag)}` : ''}</p>
+        ${w}
       </li>`;
     })
     .join('');
@@ -104,9 +122,11 @@ function ratingsBanner(state) {
 }
 
 function matrixCell(state, pack, cell, best) {
-  if (!cell) return `<td data-label="${esc(pack.name)}" class="muted">no rating</td>`;
+  const style = `style="--pc:${esc(pack.color)}"`;
+  if (!cell) return `<td ${style} data-label="${esc(pack.name)}" class="cell-td muted">no rating</td>`;
   const ev = cell.evidence.length ? `<span class="ev">${cell.evidence.map((e) => esc(nameOf(pack, e))).join(' · ')}</span>` : '';
-  return `<td data-label="${esc(pack.name)}" class="${best ? 'best' : ''}"><div class="cell">${stars(cell.stars)}${deltaTag(cell)}${lowConf(cell)}${ev}</div></td>`;
+  const tag = best ? '<span class="best-tag">Best</span>' : '';
+  return `<td ${style} data-label="${esc(pack.name)}" class="cell-td s${cell.stars}"><div class="cell">${stars(cell.stars)}${tag}${deltaTag(cell)}${lowConf(cell)}${ev}</div></td>`;
 }
 
 function renderHome(state, query = '') {
@@ -131,17 +151,22 @@ function renderHome(state, query = '') {
   if (!rows) rows = `<tr><td colspan="${state.packs.length + 1}" class="muted">No use case matches “${esc(query)}”.</td></tr>`;
 
   $app.innerHTML = `
+    <section class="hero">
+      <h1>Which skill pack for <em>which job</em>?</h1>
+      <p>Four popular Claude Code skill packs, rated by an AI model on ${state.useCases.length} everyday jobs. Pick the job, see who is strongest and which skills to use.</p>
+    </section>
     ${ratingsBanner(state)}
     ${packStrip(state)}
-    <h1>Which pack for which job?</h1>
     <div class="toolbar">
-      <input id="filter" type="search" placeholder="I need to… (try: debug, deploy, UI, review)" aria-label="Filter use cases" value="${esc(query)}">
-      <span class="legend">★ = rating relative to the other packs · highlighted = best · ▲▼ = change since last run</span>
+      <div class="search"><input id="filter" type="search" placeholder="I need to… (try: debug, deploy, UI, review)" aria-label="Filter use cases" value="${esc(query)}"></div>
+      <span class="legend"><span><span class="swatch"></span>Darker = stronger</span><span>Best = top rating for that job</span><span>▲▼ = change since last run</span></span>
     </div>
-    <table class="matrix">
-      <thead><tr><th scope="col">Use case</th>${head}</tr></thead>
-      <tbody>${rows}</tbody>
-    </table>`;
+    <div class="matrix-wrap">
+      <table class="matrix">
+        <thead><tr><th scope="col">Use case</th>${head}</tr></thead>
+        <tbody>${rows}</tbody>
+      </table>
+    </div>`;
   const input = document.getElementById('filter');
   input.addEventListener('input', () => {
     const pos = input.selectionStart;
@@ -196,10 +221,10 @@ function renderPack(state, id) {
 
   $app.innerHTML = `
     <a class="crumb" href="#/">← All use cases</a>
-    <h1 style="border-left:6px solid ${esc(p.color)};padding-left:10px">${esc(p.name)} ${badge(f)}</h1>
+    <h1 class="pack-title" style="--pc:${esc(p.color)}">${esc(p.name)} ${badge(f)}</h1>
     <p class="muted">${esc(p.tagline)} By ${esc(p.author)}. <a href="${esc(p.homepage)}">${esc(p.repo)}</a></p>
     ${freshnessLine(f)}
-    ${f ? `<p class="muted">${f.stars.toLocaleString()} stars · ${f.forks.toLocaleString()} forks · ${f.openIssues} open issues · ${esc(f.license ?? 'no license')}${f.lastRelease ? ` · latest release ${esc(f.lastRelease.tag)} (${esc(dateOnly(f.lastRelease.publishedAt))})` : ''}</p>` : ''}
+    ${f ? `<p class="muted">${f.stars.toLocaleString()} stars · ${f.forks.toLocaleString()} forks · ${f.openIssues} open issues · ${esc(f.license ?? 'license not detected')}${f.lastRelease ? ` · latest release ${esc(f.lastRelease.tag)} (${esc(dateOnly(f.lastRelease.publishedAt))})` : ''}</p>` : ''}
     <h2>Install</h2>${installBlock(p)}
     ${strong.length ? `<h2>Strongest at</h2><ul class="chips">${strong.map((u) => `<li><a href="#/use/${esc(u.id)}">${esc(u.label)}</a></li>`).join('')}</ul>` : ''}
     <div class="cols">
