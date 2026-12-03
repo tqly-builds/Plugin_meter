@@ -1,0 +1,61 @@
+{
+  "checkedAt": "2026-12-03T09:50:31.127Z",
+  "packs": {
+    "gstack": {
+      "stars": 143318,
+      "forks": 21163,
+      "openIssues": 55,
+      "license": "MIT",
+      "archived": false,
+      "lastChange": "2026-12-03T09:30:56Z",
+      "lastChangeScope": "whole repo",
+      "lastCommitUrl": "https://github.com/garrytan/gstack/commit/75ff1d37ffb0e9f5a1639587d6db75b433f97136",
+      "lastRelease": {
+        "tag": "v1.106.5.0",
+        "publishedAt": "2026-12-02T20:36:37Z",
+        "url": "https://github.com/garrytan/gstack/releases/tag/v1.106.5.0"
+      }
+    },
+    "pstack": {
+      "stars": 21226,
+      "forks": 2514,
+      "openIssues": 747,
+      "license": null,
+      "archived": false,
+      "lastChange": "2026-11-30T20:23:52Z",
+      "lastChangeScope": "pstack/",
+      "lastCommitUrl": "https://github.com/cursor/plugins/commit/eb55343ae3a4756eb49fee9367d1e870992414b4",
+      "lastRelease": null
+    },
+    "pocock": {
+      "stars": 338181,
+      "forks": 28523,
+      "openIssues": 259,
+      "license": "MIT",
+      "archived": false,
+      "lastChange": "2026-11-30T22:42:01Z",
+      "lastChangeScope": "whole repo",
+      "lastCommitUrl": "https://github.com/mattpocock/skills/commit/fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+      "lastRelease": {
+        "tag": "v1.3.2",
+        "publishedAt": "2026-10-29T10:27:41Z",
+        "url": "https://github.com/mattpocock/skills/releases/tag/v1.3.2"
+      }
+    },
+    "addy": {
+      "stars": 122274,
+      "forks": 12724,
+      "openIssues": 102,
+      "license": "MIT",
+      "archived": false,
+      "lastChange": "2026-12-03T05:46:18Z",
+      "lastChangeScope": "whole repo",
+      "lastCommitUrl": "https://github.com/addyosmani/agent-skills/commit/57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "lastRelease": {
+        "tag": "0.6.19",
+        "publishedAt": "2026-12-03T05:46:21Z",
+        "url": "https://github.com/addyosmani/agent-skills/releases/tag/0.6.19"
+      }
+    }
+  }
+}
