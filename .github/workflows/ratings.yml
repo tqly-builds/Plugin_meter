@@ -1,0 +1,60 @@
+name: AI ratings (1st and 15th of each month)
+
+# Asks an OpenRouter model to rate every pack on every use case. Triggered ONLY by the schedule or the manual
+# button, never by pull requests, so a fork can never cause a run that uses your API key.
+on:
+  schedule:
+    - cron: '23 6 1,15 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: data-update
+  cancel-in-progress: false
+
+jobs:
+  rate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Unit tests
+        run: node --test "test/*.test.mjs"
+      - name: Read skill lists from the four packs
+        run: node scripts/fetch-skills.mjs
+      - name: Rate with OpenRouter
+        run: node scripts/rate.mjs
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          OPENROUTER_MODEL: ${{ vars.OPENROUTER_MODEL }}
+          MAX_COST_USD: ${{ vars.MAX_COST_USD || '5' }}
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data
+          git diff --cached --quiet || git commit -m "data: AI ratings $(date -u +%F)"
+          git push
+      - name: Open an issue for suggested use cases
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          count=$(node -e 'const r=require("./site/data/ratings/latest.json");console.log((r.suggestedUseCases||[]).length)')
+          if [ "$count" -gt 0 ]; then
+            node -e 'const r=require("./site/data/ratings/latest.json");console.log("The rating model suggests these use cases that config/use-cases.json does not cover. Add the ones you want; nothing changes automatically.\n\n"+r.suggestedUseCases.map(s=>`- **${s.label}** (\`${s.id}\`): ${s.why}`).join("\n"))' > /tmp/suggestions.md
+            gh issue create --title "Suggested use cases ($(date -u +%F))" --body-file /tmp/suggestions.md
+          fi
+      - name: Open an issue if the run failed
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --title "AI rating run failed ($(date -u +%F))" \
+            --body "The scheduled rating run failed, so the previous ratings stay online (the site shows a stale banner after 35 days). See the run log: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

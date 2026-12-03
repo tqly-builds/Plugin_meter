@@ -1,0 +1,14 @@
+{
+  "name": "plugin-meter",
+  "private": true,
+  "type": "module",
+  "description": "Compares four Claude Code skill packs by use case; rated by an AI model every two weeks.",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test "test/*.test.mjs"",
+    "fetch-skills": "node scripts/fetch-skills.mjs",
+    "freshness": "node scripts/freshness.mjs",
+    "rate": "node scripts/rate.mjs",
+    "serve": "node scripts/serve.mjs"
+  }
+}

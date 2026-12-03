@@ -1,0 +1,72 @@
+{
+  "packs": [
+    {
+      "id": "gstack",
+      "name": "gstack",
+      "author": "Garry Tan",
+      "repo": "garrytan/gstack",
+      "homepage": "https://github.com/garrytan/gstack",
+      "color": "#c2410c",
+      "namespace": null,
+      "freshnessPath": null,
+      "skillFilter": "^([^/]+/)?SKILL\\.md$",
+      "tagline": "A virtual engineering team: product, plan reviews, real-browser QA, ship.",
+      "install": [
+        "/plugin marketplace add garrytan/gstack",
+        "/plugin install gstack@gstack",
+        "/gstack:gstack-setup"
+      ],
+      "installNote": "The plugin is only an installer. gstack-setup clones the real skills into ~/.claude/skills/gstack and needs Git and Bun, so its skills are NOT prefixed with a plugin name."
+    },
+    {
+      "id": "pstack",
+      "name": "pstack",
+      "author": "Lauren Tan (poteto)",
+      "repo": "cursor/plugins",
+      "homepage": "https://github.com/cursor/plugins/tree/main/pstack",
+      "color": "#7c3aed",
+      "namespace": "pstack",
+      "freshnessPath": "pstack",
+      "skillFilter": "^pstack/skills/[^/]+/SKILL\\.md$",
+      "tagline": "Rigor-first principles and playbooks; parallel, multi-model agents.",
+      "install": [
+        "/plugin marketplace add cursor/plugins",
+        "/plugin install pstack@cursor-plugins"
+      ],
+      "installNote": "Lives in the pstack/ folder of cursor/plugins. Cursor-first; the Claude Code copy skips Cursor-only steps."
+    },
+    {
+      "id": "pocock",
+      "name": "Matt Pocock",
+      "author": "Matt Pocock",
+      "repo": "mattpocock/skills",
+      "homepage": "https://github.com/mattpocock/skills",
+      "color": "#0369a1",
+      "namespace": "mattpocock-skills",
+      "freshnessPath": null,
+      "skillFilter": "^skills/(engineering|productivity)/[^/]+/SKILL\\.md$",
+      "tagline": "Small composable skills: grill, spec, tickets, implement, TDD, architecture.",
+      "install": [
+        "claude plugin install mattpocock-skills@claude-plugins-official"
+      ],
+      "installNote": "Only the engineering/ and productivity/ folders are published in the plugin; in-progress/ and misc/ are ignored here."
+    },
+    {
+      "id": "addy",
+      "name": "Addy Osmani",
+      "author": "Addy Osmani",
+      "repo": "addyosmani/agent-skills",
+      "homepage": "https://github.com/addyosmani/agent-skills",
+      "color": "#15803d",
+      "namespace": "agent-skills",
+      "freshnessPath": null,
+      "skillFilter": "^skills/[^/]+/SKILL\\.md$",
+      "tagline": "Lifecycle skills with quality gates: spec, plan, build, test, review, ship.",
+      "install": [
+        "/plugin marketplace add addyosmani/agent-skills",
+        "/plugin install agent-skills@addy-agent-skills"
+      ],
+      "installNote": "Where a built-in command has the same name (such as /review), use the namespaced form /agent-skills:review."
+    }
+  ]
+}

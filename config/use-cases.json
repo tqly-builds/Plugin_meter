@@ -1,0 +1,37 @@
+{
+  "groups": [
+    { "id": "define", "label": "Define" },
+    { "id": "build", "label": "Build" },
+    { "id": "verify", "label": "Verify" },
+    { "id": "ship", "label": "Ship" },
+    { "id": "agent-ops", "label": "Agent ops" }
+  ],
+  "useCases": [
+    { "id": "clarify-requirements", "group": "define", "label": "Clarify requirements", "description": "Interview the user or stress-test an idea before anything is built.", "keywords": ["interview", "grill", "idea", "requirements", "product"] },
+    { "id": "write-spec", "group": "define", "label": "Write a spec", "description": "Turn a conversation or idea into a written spec or PRD.", "keywords": ["spec", "prd", "requirements document"] },
+    { "id": "plan-and-breakdown", "group": "define", "label": "Plan and break down tasks", "description": "Order work into tasks or tickets and plan multi-step or multi-session efforts.", "keywords": ["plan", "tickets", "tasks", "roadmap"] },
+    { "id": "architecture-domain-design", "group": "define", "label": "Architecture and domain design", "description": "Module structure, types, domain models and design trade-offs before coding.", "keywords": ["architecture", "design", "domain", "modules", "types"] },
+
+    { "id": "ui-design-build", "group": "build", "label": "UI design and build", "description": "Design, prototype and build user interfaces.", "keywords": ["ui", "frontend", "design", "css", "components"] },
+    { "id": "accessibility", "group": "build", "label": "Accessibility", "description": "Audit and fix accessibility problems such as WCAG conformance.", "keywords": ["a11y", "wcag", "screen reader"] },
+    { "id": "refactor-simplify", "group": "build", "label": "Refactor and simplify", "description": "Reduce complexity and diff size without changing behavior.", "keywords": ["refactor", "simplify", "cleanup", "dead code"] },
+    { "id": "api-interface-design", "group": "build", "label": "API and interface design", "description": "Design stable APIs, contracts and module boundaries.", "keywords": ["api", "interface", "contract", "boundary"] },
+
+    { "id": "unit-testing-tdd", "group": "verify", "label": "Unit testing and TDD", "description": "Write tests first, regression tests and good test practice.", "keywords": ["tdd", "tests", "unit", "regression"] },
+    { "id": "browser-qa", "group": "verify", "label": "Real-browser QA", "description": "Test running apps end to end in a real browser or by driving the app like a user.", "keywords": ["e2e", "browser", "qa", "playwright", "devtools"] },
+    { "id": "debugging", "group": "verify", "label": "Debugging", "description": "Find root causes of bugs and failures systematically.", "keywords": ["bug", "debug", "root cause", "failure"] },
+    { "id": "code-review", "group": "verify", "label": "Code review", "description": "Review diffs and pull requests, including adversarial or multi-model review.", "keywords": ["review", "diff", "pr", "adversarial"] },
+    { "id": "security", "group": "verify", "label": "Security", "description": "Find and fix vulnerabilities and harden code.", "keywords": ["security", "owasp", "vulnerability", "auth"] },
+    { "id": "performance", "group": "verify", "label": "Performance", "description": "Measure, profile and improve speed or resource use.", "keywords": ["performance", "benchmark", "profiling", "speed"] },
+
+    { "id": "ci-cd-deploy", "group": "ship", "label": "CI/CD and deploy", "description": "Pipelines, release checklists, deploys and post-deploy monitoring.", "keywords": ["ci", "cd", "deploy", "release", "launch", "canary"] },
+    { "id": "git-pr-workflow", "group": "ship", "label": "Git and PR workflow", "description": "Commits, branches, pull request descriptions and changelogs.", "keywords": ["git", "commit", "pr", "changelog"] },
+    { "id": "migrations-deprecation", "group": "ship", "label": "Migrations and deprecation", "description": "Remove old systems, migrate callers or data safely.", "keywords": ["migration", "deprecation", "legacy"] },
+    { "id": "docs-writing", "group": "ship", "label": "Docs and writing", "description": "Documentation, ADRs, technical writing and prose quality.", "keywords": ["docs", "documentation", "adr", "writing"] },
+
+    { "id": "parallel-multi-agent", "group": "agent-ops", "label": "Parallel and multi-model agents", "description": "Run several agents or models in parallel and merge or compare results.", "keywords": ["parallel", "swarm", "subagents", "multi-model"] },
+    { "id": "destructive-command-guardrails", "group": "agent-ops", "label": "Guardrails against destructive commands", "description": "Hooks or rules that stop the agent from running dangerous commands.", "keywords": ["guardrail", "safety", "hooks", "destructive"] },
+    { "id": "anti-excuse-discipline", "group": "agent-ops", "label": "Anti-excuse discipline", "description": "Keep the agent from cutting corners, skipping verification or lowering the quality bar.", "keywords": ["discipline", "verification", "quality bar", "rationalization"] },
+    { "id": "context-memory", "group": "agent-ops", "label": "Context and memory management", "description": "Handoffs, saved context, memory and managing the context window.", "keywords": ["context", "memory", "handoff", "recall"] }
+  ]
+}
