@@ -1,6 +1,7 @@
 # Plugin Meter
 
 A public comparison of four Claude Code skill packs, rated by an AI model every two weeks:
+https://pluginmeter.lyforge.net/
 
 | Pack | Source |
 |---|---|
