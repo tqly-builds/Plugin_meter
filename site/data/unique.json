@@ -1,0 +1,141 @@
+{
+  "ratedAt": "2026-12-03T09:57:46.432Z",
+  "packs": {
+    "gstack": [
+      {
+        "skill": "ios-qa",
+        "reason": "Live-device QA for SwiftUI iOS apps; no other pack tests on real iPhone/iPad hardware."
+      },
+      {
+        "skill": "digital-twin",
+        "reason": "Headless end-to-end tests using contract-checked local fakes of external APIs like Stripe and Slack."
+      },
+      {
+        "skill": "ubicloud",
+        "reason": "Runs heavy suites on ephemeral 16-vCPU Ubicloud VMs with TTL, reaper, quota preflight, and watchdog."
+      },
+      {
+        "skill": "eval-plan",
+        "reason": "Preregisters paid evals, dry-runs at zero cost, and gates a priced pilot on a spend table."
+      },
+      {
+        "skill": "make-pdf",
+        "reason": "Converts markdown into a finished PDF without hand-coding ReportLab, WeasyPrint, or fpdf."
+      },
+      {
+        "skill": "diagram",
+        "reason": "Turns English or Mermaid into an editable Excalidraw file plus rendered SVG."
+      },
+      {
+        "skill": "scrape",
+        "reason": "Pulls data from web pages through a real signed-in Aside browser session."
+      },
+      {
+        "skill": "skillify",
+        "reason": "Codifies a successful scrape flow into a permanent browser-skill on disk."
+      }
+    ],
+    "pstack": [
+      {
+        "skill": "ketchup-video",
+        "reason": "Produces a subtitled slide video recapping chat changes and pending decisions; no other pack does video catch-up."
+      },
+      {
+        "skill": "make-bot-ui",
+        "reason": "Builds custom UI that wakes a Grok Bot via webhook with sender key; no equivalent elsewhere."
+      },
+      {
+        "skill": "no-comments",
+        "reason": "Spawns Comment Sicko to fix comment findings and encode claimed constraints; unique workflow."
+      },
+      {
+        "skill": "statechart",
+        "reason": "Checks TLA+ models with TLC or Lean proofs and renders Mermaid bug paths and lemma graphs."
+      },
+      {
+        "skill": "create-formal-verification-skill",
+        "reason": "Generates project-local formal-verification skills for high-risk code in any language."
+      },
+      {
+        "skill": "maintain-formal-verification-skill",
+        "reason": "Updates formal models, harnesses, and proofs after verified code changes; no other pack maintains proofs."
+      },
+      {
+        "skill": "arena",
+        "reason": "Runs parallel candidates, selects a base, and grafts losers' strongest parts; unique merge strategy."
+      },
+      {
+        "skill": "show-me-your-work",
+        "reason": "Keeps a TSV decision log with evidence for long unattended work; no equivalent."
+      }
+    ],
+    "pocock": [
+      {
+        "skill": "wizard",
+        "reason": "Generates an interactive bash wizard for human-only provisioning, credential, or CI steps."
+      },
+      {
+        "skill": "to-questionnaire",
+        "reason": "Turns an unanswerable decision into a questionnaire for someone else to fill in."
+      },
+      {
+        "skill": "prototype",
+        "reason": "Builds a throwaway prototype to test a state model or design question before committing."
+      },
+      {
+        "skill": "triage",
+        "reason": "Moves issues and external PRs through triage roles, verifies, grills, and writes agent-ready briefs."
+      },
+      {
+        "skill": "improve-codebase-architecture",
+        "reason": "Scans for module-deepening opportunities, renders a visual HTML report, then grills the chosen refactor."
+      },
+      {
+        "skill": "research",
+        "reason": "Investigates a question against primary sources and writes findings to a Markdown file; no equivalent research skill."
+      },
+      {
+        "skill": "pr",
+        "reason": "Writes a pull-request body; no other pack has a skill dedicated to composing PR descriptions."
+      },
+      {
+        "skill": "handoff",
+        "reason": "Compacts conversation into a handoff document for another agent; others save/restore context but not agent handoff."
+      }
+    ],
+    "addy": [
+      {
+        "skill": "accessibility-engineering",
+        "reason": "Audits and remediates WCAG 2.2 AA violations; no other pack has an accessibility conformance skill."
+      },
+      {
+        "skill": "security-and-hardening",
+        "reason": "Hardens application code against vulnerabilities; other packs only guard destructive commands or review plans."
+      },
+      {
+        "skill": "observability-and-instrumentation",
+        "reason": "Adds logging, metrics, tracing, and alerting to production code; no other pack instruments runtime behavior."
+      },
+      {
+        "skill": "constraint-driven-development",
+        "reason": "Turns a project's quality bar into an explicit contract that prevents agents from silently lowering standards."
+      },
+      {
+        "skill": "ci-cd-and-automation",
+        "reason": "Sets up CI/CD pipelines and automated quality gates; other packs ship or deploy but do not configure pipelines."
+      },
+      {
+        "skill": "performance-optimization",
+        "reason": "Optimizes frontend, backend, query, and database performance; other packs only benchmark or vet measurements."
+      },
+      {
+        "skill": "documentation-and-adrs",
+        "reason": "Records architecture decisions and detects documentation drift from code; other doc skills generate or update docs."
+      },
+      {
+        "skill": "context-engineering",
+        "reason": "Optimizes agent context setup across sessions and task switches; other packs only save, restore, or guard context."
+      }
+    ]
+  }
+}

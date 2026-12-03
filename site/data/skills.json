@@ -1,7 +1,7 @@
 {
   "packs": {
     "gstack": {
-      "commit": "dc0be2418df003d79f8abcaf43e68ee32836d7a0",
+      "commit": "75ff1d37ffb0e9f5a1639587d6db75b433f97136",
       "skills": [
         {
           "name": "autoplan",
@@ -97,6 +97,11 @@
           "name": "diagram",
           "description": "Turn an English description (or mermaid source) into a diagram triplet: the source, an editable .excalidraw file you can open on excalidraw.com, and rendered SVG + PNG. Use for: make a diagram, draw a diagram. (gstack)",
           "path": "diagram/SKILL.md"
+        },
+        {
+          "name": "digital-twin",
+          "description": "Headless end-to-end tests with local, contract-checked fakes of external APIs (Stripe, Slack, GitHub, OAuth). Use for: mock stripe, test webhooks. (gstack)",
+          "path": "digital-twin/SKILL.md"
         },
         {
           "name": "document-generate",
@@ -316,7 +321,7 @@
       ]
     },
     "pstack": {
-      "commit": "2d63484fd8cfee92618c79d2131d5e53822cb40f",
+      "commit": "ee0b0d82edfc0b352f78943a4703b7866d0f98e6",
       "skills": [
         {
           "name": "architect",
@@ -756,7 +761,7 @@
       ]
     },
     "addy": {
-      "commit": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+      "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
       "skills": [
         {
           "name": "accessibility-engineering",
@@ -850,7 +855,7 @@
         },
         {
           "name": "performance-optimization",
-          "description": "Optimizes application performance across frontend, backend, queries, and databases. Use when performance requirements exist, when you suspect performance regressions, when Core Web Vitals or load times need improvement, when N+1 query patterns need fixing, or when profiling reveals bottlenecks.",
+          "description": "Optimizes application performance across frontend, backend, queries, and databases. Use when performance requirements exist, when you suspect performance regressions, when Core Web Vitals or load times need improvement, when N+1 query patterns need fixing, or when profiling reveals bottlenecks. Use when asked why code is slow or how to make it fast, even when the code is pasted inline and the fix looks obvious.",
           "path": "skills/performance-optimization/SKILL.md"
         },
         {
