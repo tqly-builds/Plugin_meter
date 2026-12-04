@@ -1,41 +1,41 @@
 {
-  "checkedAt": "2026-12-03T09:50:31.127Z",
+  "checkedAt": "2026-12-04T14:00:18.702Z",
   "packs": {
     "gstack": {
-      "stars": 143318,
-      "forks": 21163,
-      "openIssues": 55,
+      "stars": 142478,
+      "forks": 21210,
+      "openIssues": 52,
       "license": "MIT",
       "archived": false,
-      "lastChange": "2026-12-03T09:30:56Z",
+      "lastChange": "2026-12-04T12:34:57Z",
       "lastChangeScope": "whole repo",
-      "lastCommitUrl": "https://github.com/garrytan/gstack/commit/75ff1d37ffb0e9f5a1639587d6db75b433f97136",
+      "lastCommitUrl": "https://github.com/garrytan/gstack/commit/2ea5d6d838a5084cc9188be6b123fbcd2cdea56f",
       "lastRelease": {
-        "tag": "v1.106.5.0",
-        "publishedAt": "2026-12-02T20:36:37Z",
-        "url": "https://github.com/garrytan/gstack/releases/tag/v1.106.5.0"
+        "tag": "v1.107.0.0",
+        "publishedAt": "2026-12-03T21:05:26Z",
+        "url": "https://github.com/garrytan/gstack/releases/tag/v1.107.0.0"
       }
     },
     "pstack": {
-      "stars": 21226,
-      "forks": 2514,
-      "openIssues": 747,
+      "stars": 21533,
+      "forks": 2586,
+      "openIssues": 750,
       "license": null,
       "archived": false,
-      "lastChange": "2026-11-30T20:23:52Z",
+      "lastChange": "2026-12-04T02:00:21Z",
       "lastChangeScope": "pstack/",
-      "lastCommitUrl": "https://github.com/cursor/plugins/commit/eb55343ae3a4756eb49fee9367d1e870992414b4",
+      "lastCommitUrl": "https://github.com/cursor/plugins/commit/aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb",
       "lastRelease": null
     },
     "pocock": {
-      "stars": 338181,
-      "forks": 28523,
-      "openIssues": 259,
+      "stars": 339052,
+      "forks": 28614,
+      "openIssues": 256,
       "license": "MIT",
       "archived": false,
-      "lastChange": "2026-11-30T22:42:01Z",
+      "lastChange": "2026-12-04T09:06:56Z",
       "lastChangeScope": "whole repo",
-      "lastCommitUrl": "https://github.com/mattpocock/skills/commit/fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+      "lastCommitUrl": "https://github.com/mattpocock/skills/commit/e4d08bbd9e963d9c2ffabefe892a6b2e7f3d1ed1",
       "lastRelease": {
         "tag": "v1.3.2",
         "publishedAt": "2026-10-29T10:27:41Z",
@@ -43,8 +43,8 @@
       }
     },
     "addy": {
-      "stars": 122274,
-      "forks": 12724,
+      "stars": 122569,
+      "forks": 12750,
       "openIssues": 102,
       "license": "MIT",
       "archived": false,
