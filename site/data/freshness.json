@@ -1,15 +1,15 @@
 {
-  "checkedAt": "2026-12-04T14:00:18.702Z",
+  "checkedAt": "2026-12-05T14:20:33.567Z",
   "packs": {
     "gstack": {
-      "stars": 142478,
-      "forks": 21210,
-      "openIssues": 52,
+      "stars": 142568,
+      "forks": 21229,
+      "openIssues": 56,
       "license": "MIT",
       "archived": false,
-      "lastChange": "2026-12-04T12:34:57Z",
+      "lastChange": "2026-12-05T13:51:25Z",
       "lastChangeScope": "whole repo",
-      "lastCommitUrl": "https://github.com/garrytan/gstack/commit/2ea5d6d838a5084cc9188be6b123fbcd2cdea56f",
+      "lastCommitUrl": "https://github.com/garrytan/gstack/commit/417dd983ca2a3e0000221e153bd0f95b6ad47f25",
       "lastRelease": {
         "tag": "v1.107.0.0",
         "publishedAt": "2026-12-03T21:05:26Z",
@@ -17,9 +17,9 @@
       }
     },
     "pstack": {
-      "stars": 21533,
-      "forks": 2586,
-      "openIssues": 750,
+      "stars": 21793,
+      "forks": 2701,
+      "openIssues": 759,
       "license": null,
       "archived": false,
       "lastChange": "2026-12-04T02:00:21Z",
@@ -28,14 +28,14 @@
       "lastRelease": null
     },
     "pocock": {
-      "stars": 339052,
-      "forks": 28614,
-      "openIssues": 256,
+      "stars": 340091,
+      "forks": 28808,
+      "openIssues": 246,
       "license": "MIT",
       "archived": false,
-      "lastChange": "2026-12-04T09:06:56Z",
+      "lastChange": "2026-12-05T12:04:54Z",
       "lastChangeScope": "whole repo",
-      "lastCommitUrl": "https://github.com/mattpocock/skills/commit/e4d08bbd9e963d9c2ffabefe892a6b2e7f3d1ed1",
+      "lastCommitUrl": "https://github.com/mattpocock/skills/commit/f72828b1963140a33111a18bb3c4c64ebac305bc",
       "lastRelease": {
         "tag": "v1.3.2",
         "publishedAt": "2026-10-29T10:27:41Z",
@@ -43,8 +43,8 @@
       }
     },
     "addy": {
-      "stars": 122569,
-      "forks": 12750,
+      "stars": 122805,
+      "forks": 12765,
       "openIssues": 102,
       "license": "MIT",
       "archived": false,
