@@ -1,15 +1,15 @@
 {
-  "checkedAt": "2026-12-06T14:23:41.090Z",
+  "checkedAt": "2026-12-07T16:58:19.047Z",
   "packs": {
     "gstack": {
-      "stars": 142671,
-      "forks": 21242,
-      "openIssues": 44,
+      "stars": 142798,
+      "forks": 21259,
+      "openIssues": 49,
       "license": "MIT",
       "archived": false,
-      "lastChange": "2026-12-06T12:41:46Z",
+      "lastChange": "2026-12-07T16:50:42Z",
       "lastChangeScope": "whole repo",
-      "lastCommitUrl": "https://github.com/garrytan/gstack/commit/bb0482d76676074cce9c96cd003a6f3049580c7d",
+      "lastCommitUrl": "https://github.com/garrytan/gstack/commit/b7449b881a4b896e62a34c39470343f3e043c848",
       "lastRelease": {
         "tag": "v1.109.0.0",
         "publishedAt": "2026-12-06T02:25:59Z",
@@ -17,9 +17,9 @@
       }
     },
     "pstack": {
-      "stars": 22032,
-      "forks": 2771,
-      "openIssues": 764,
+      "stars": 22257,
+      "forks": 2738,
+      "openIssues": 771,
       "license": null,
       "archived": false,
       "lastChange": "2026-12-04T02:00:21Z",
@@ -28,14 +28,14 @@
       "lastRelease": null
     },
     "pocock": {
-      "stars": 340956,
-      "forks": 28933,
-      "openIssues": 245,
+      "stars": 341819,
+      "forks": 29019,
+      "openIssues": 240,
       "license": "MIT",
       "archived": false,
-      "lastChange": "2026-12-06T13:30:00Z",
+      "lastChange": "2026-12-07T11:11:55Z",
       "lastChangeScope": "whole repo",
-      "lastCommitUrl": "https://github.com/mattpocock/skills/commit/c31e1691f9d22911b0819d8bf8e4624fdf190a9f",
+      "lastCommitUrl": "https://github.com/mattpocock/skills/commit/b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "lastRelease": {
         "tag": "v1.3.2",
         "publishedAt": "2026-10-29T10:27:41Z",
@@ -43,9 +43,9 @@
       }
     },
     "addy": {
-      "stars": 122979,
-      "forks": 12785,
-      "openIssues": 104,
+      "stars": 123239,
+      "forks": 12816,
+      "openIssues": 106,
       "license": "MIT",
       "archived": false,
       "lastChange": "2026-12-03T05:46:18Z",
