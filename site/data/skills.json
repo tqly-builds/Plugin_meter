@@ -1,11 +1,11 @@
 {
   "packs": {
     "gstack": {
-      "commit": "75ff1d37ffb0e9f5a1639587d6db75b433f97136",
+      "commit": "6bcda130f10340fa84911fddfbcbe4474f95b8df",
       "skills": [
         {
           "name": "autoplan",
-          "description": "Auto-review pipeline — runs the CEO, design, eng and DX reviews in order (lean run: one reviewer), auto-deciding. Use for: run all reviews, automatic review pipeline. (gstack)",
+          "description": "Auto-review pipeline for feature plans/RFCs before coding: CEO, design, eng, DX (for PR code diffs, use /review). Use for: autoplan, review plan. (gstack)",
           "path": "autoplan/SKILL.md"
         },
         {
@@ -20,7 +20,7 @@
         },
         {
           "name": "browse",
-          "description": "Drive a real browser through Aside: open a page, read it, click through a flow, take screenshots, check console errors. Use for: browse a page, open this url, take page screenshot. (gstack)",
+          "description": "Drive a real browser via Aside: open pages, click flows, take screenshots, check console. Use for: browse a page, open this url, take page screenshot. (gstack)",
           "path": "browse/SKILL.md"
         },
         {
@@ -35,22 +35,27 @@
         },
         {
           "name": "captain",
-          "description": "Run a crew of coding agents from one controller (also /crew): lanes send READY blocks and never merge; the controller merges through trains, keeps the digest, relays approvals, fixes flakes daily. Use for: captain, crew. (gstack)",
+          "description": "Control a crew of coding agents (/crew): lanes send READY; controller merges trains, keeps the digest, and fixes flakes. Use for: captain, crew. (gstack)",
           "path": "captain/SKILL.md"
         },
         {
           "name": "careful",
-          "description": "Safety guardrails for destructive commands. Use for: be careful, warn before destructive, safety mode. (gstack)",
+          "description": "Safety guardrails for destructive commands (not for general coding cautions). Use for: careful mode, warn before destructive, safety mode. (gstack)",
           "path": "careful/SKILL.md"
         },
         {
+          "name": "ci-audit",
+          "description": "Audit GitHub Actions speed, critical path, runner spend, cache, concurrency, and VM defaults. Use for: ci audit, ci speed, why is ci slow. (gstack)",
+          "path": "ci-audit/SKILL.md"
+        },
+        {
           "name": "codex",
-          "description": "OpenAI Codex CLI wrapper — three modes. Use for: codex review, second opinion, outside voice challenge. (gstack)",
+          "description": "OpenAI Codex CLI wrapper: three modes. Use for: codex review, second opinion, outside voice challenge. (gstack)",
           "path": "codex/SKILL.md"
         },
         {
           "name": "context-restore",
-          "description": "Restore working context saved earlier by /context-save. Use for: resume where i left off, restore context, where was i. (gstack)",
+          "description": "Restore working context from /context-save. Use for: resume where i left off, restore context, where was i. (gstack)",
           "path": "context-restore/SKILL.md"
         },
         {
@@ -60,7 +65,7 @@
         },
         {
           "name": "design-consultation",
-          "description": "Design consultation: understands your product, researches the landscape, proposes a complete design system (aesthetic, typography, color, layout, spacing, motion), and generates font+color preview... (gstack)",
+          "description": "Design consultation: researches your space, proposes a complete design system, and previews fonts and colors. Use for: design system, create a brand. (gstack)",
           "path": "design-consultation/SKILL.md"
         },
         {
@@ -75,17 +80,22 @@
         },
         {
           "name": "design-review",
-          "description": "Designer's eye QA: finds visual inconsistency, spacing issues, hierarchy problems, AI slop patterns, and slow interactions — then fixes them; --build checks UI while you build it. Use for: visual design audit, design qa. (gstack)",
+          "description": "Designer's eye QA: fixes live visual/spacing issues; --build checks UI while you build it (for plans, use /plan-design-review; not 1-line tweaks). (gstack)",
           "path": "design-review/SKILL.md"
         },
         {
           "name": "design-shotgun",
-          "description": "Design shotgun: generate multiple AI design variants, open a comparison board, collect structured feedback, and iterate. Use for: explore design variants, build working versions. (gstack)",
+          "description": "Design shotgun: generate AI design variants, open a comparison board, get feedback, iterate. Use for: explore design variants, build working versions. (gstack)",
           "path": "design-shotgun/SKILL.md"
         },
         {
+          "name": "design-taste",
+          "description": "Measure a URL or image into a taste specimen canvas with verified tokens and DESIGN.md. (gstack)",
+          "path": "design-taste/SKILL.md"
+        },
+        {
           "name": "deslop-shared-libs",
-          "description": "Find worthwhile shared-code extractions in recent work. Use for: find code worth sharing. (gstack)",
+          "description": "Find duplicated utilities and deduplicate shared code in recent work (report-only). Use for: find code worth sharing. (gstack)",
           "path": "deslop-shared-libs/SKILL.md"
         },
         {
@@ -95,12 +105,12 @@
         },
         {
           "name": "diagram",
-          "description": "Turn an English description (or mermaid source) into a diagram triplet: the source, an editable .excalidraw file you can open on excalidraw.com, and rendered SVG + PNG. Use for: make a diagram, draw a diagram. (gstack)",
+          "description": "Turn English or mermaid into a diagram triplet: source, editable .excalidraw file, and rendered SVG + PNG. Use for: make a diagram, draw a diagram. (gstack)",
           "path": "diagram/SKILL.md"
         },
         {
           "name": "digital-twin",
-          "description": "Headless end-to-end tests with local, contract-checked fakes of external APIs (Stripe, Slack, GitHub, OAuth). Use for: mock stripe, test webhooks. (gstack)",
+          "description": "Use when testing or verifying external APIs, webhooks, OAuth, billing, email, multi-service workers without live keys or mocks. Use for: digital twin. (gstack)",
           "path": "digital-twin/SKILL.md"
         },
         {
@@ -125,7 +135,7 @@
         },
         {
           "name": "gstack",
-          "description": "Picks the gstack skill that fits a request: planning, review, QA, shipping, docs, security or design. Use for: gstack, which gstack skill, route this with gstack. (gstack)",
+          "description": "Picks the right gstack skill: planning, review, QA, shipping, docs, security or design. Use for: gstack, which gstack skill, route this with gstack. (gstack)",
           "path": "SKILL.md"
         },
         {
@@ -135,7 +145,7 @@
         },
         {
           "name": "gstack-upgrade",
-          "description": "Upgrade gstack to the latest version. Use for: upgrade gstack, update gstack version.",
+          "description": "Upgrade gstack to the latest version. Use for: upgrade gstack, update gstack version. (gstack)",
           "path": "gstack-upgrade/SKILL.md"
         },
         {
@@ -145,7 +155,7 @@
         },
         {
           "name": "health",
-          "description": "Code quality dashboard. Use for: code health check, quality dashboard. (gstack)",
+          "description": "Code quality dashboard: wraps typecheck, lint, tests, and dead-code checks into a weighted 0-10 score over time. Use for: code health check. (gstack)",
           "path": "health/SKILL.md"
         },
         {
@@ -185,13 +195,18 @@
         },
         {
           "name": "learn",
-          "description": "Manage project learnings. Use for: show learnings, learn my taste.",
+          "description": "Manage project learnings. Use for: show learnings, learn my taste. (gstack)",
           "path": "learn/SKILL.md"
         },
         {
           "name": "make-pdf",
-          "description": "Always read first before any PDF (letters, essays, reports, resumes); don't hand-code ReportLab, WeasyPrint or fpdf: one command turns markdown into a finished PDF, faster. Use for: create pdf, write pdf, export pdf. (gstack)",
+          "description": "Read first before any PDF (skip ReportLab, WeasyPrint or fpdf): one command turns markdown into a PDF. Use for: create pdf, write pdf, export pdf. (gstack)",
           "path": "make-pdf/SKILL.md"
+        },
+        {
+          "name": "merge-queue",
+          "description": "Rank pull requests by what can land and who can unblock the rest. (gstack)",
+          "path": "merge-queue/SKILL.md"
         },
         {
           "name": "modernize",
@@ -200,12 +215,12 @@
         },
         {
           "name": "office-hours",
-          "description": "YC Office Hours — two modes. Use for: brainstorm this, is this worth building. (gstack)",
+          "description": "YC Office Hours: Startup mode (product/demand validation) and Builder mode (side-project/OSS ideation to design doc); not for narrow code/schema Q&A. (gstack)",
           "path": "office-hours/SKILL.md"
         },
         {
           "name": "open-gstack-browser",
-          "description": "Launch GStack Browser — AI-controlled Chromium with the sidebar extension baked in. Use for: open gstack browser, launch chromium.",
+          "description": "Launch GStack Browser: AI-controlled Chromium with the sidebar extension baked in. Use for: open gstack browser, launch chromium. (gstack)",
           "path": "open-gstack-browser/SKILL.md"
         },
         {
@@ -220,7 +235,7 @@
         },
         {
           "name": "plan-design-review",
-          "description": "Designer's eye plan review — interactive, like CEO and Eng review. Use for: design plan review, review ux plan. (gstack)",
+          "description": "Designer's eye plan review (interactive; for live-UI visual fixes, use /design-review). Use for: design plan review, review ux plan. (gstack)",
           "path": "plan-design-review/SKILL.md"
         },
         {
@@ -230,7 +245,7 @@
         },
         {
           "name": "plan-eng-review",
-          "description": "Use when planning a feature or reviewing a plan: locks in architecture, data flow, edge cases, tests and performance. Use for: plan a feature, review architecture, eng plan review. (gstack)",
+          "description": "Use when planning a feature or reviewing a plan: locks in architecture, data flow, edge cases, tests. Use for: plan a feature, review architecture. (gstack)",
           "path": "plan-eng-review/SKILL.md"
         },
         {
@@ -239,13 +254,18 @@
           "path": "plan-tune/SKILL.md"
         },
         {
+          "name": "port",
+          "description": "Plan capped migration slices, track trunk drift, verify base syncs, and run isolated mutation audits for large rewrites. Use for /port. (gstack)",
+          "path": "port/SKILL.md"
+        },
+        {
           "name": "qa",
-          "description": "Use when you test the site, API or CLI and fix bugs. Use for: qa test this, find bugs on site, test the site. (gstack)",
+          "description": "Use when you test the site, API, CLI, background jobs, workers, or webhooks and fix bugs (for report-only without edits, use /qa-only). (gstack)",
           "path": "qa/SKILL.md"
         },
         {
           "name": "qa-only",
-          "description": "Report browser/API/CLI/job/worker/webhook bugs. Use for: qa report only, just report bugs, test but dont fix. (gstack)",
+          "description": "Report browser/API/CLI/job/worker/webhook bugs without editing code (to fix bugs, use /qa). Use for: qa report only, just report bugs. (gstack)",
           "path": "qa-only/SKILL.md"
         },
         {
@@ -265,7 +285,7 @@
         },
         {
           "name": "scrape",
-          "description": "Pull data from a web page through the Aside browser — your real, already signed-in sessions. Use for: scrape this page, get data from, pull from. (gstack)",
+          "description": "Pull data from a web page through the Aside browser (your real, already signed-in sessions). Use for: scrape this page, get data from, pull from. (gstack)",
           "path": "scrape/SKILL.md"
         },
         {
@@ -275,12 +295,12 @@
         },
         {
           "name": "setup-deploy",
-          "description": "Configure deployment settings for /land-and-deploy. Use for: configure deploy, setup deployment.",
+          "description": "Configure deployment settings for /land-and-deploy. Use for: configure deploy, setup deployment. (gstack)",
           "path": "setup-deploy/SKILL.md"
         },
         {
           "name": "setup-gbrain",
-          "description": "Set up gbrain for this coding agent: install the CLI, initialize a local PGLite or Supabase brain, register MCP, capture per-remote trust policy. Use for: setup gbrain, install gbrain, connect gbrain. (gstack)",
+          "description": "Set up gbrain: install the CLI, initialize a PGLite or Supabase brain, register MCP and trust. Use for: setup gbrain, install gbrain, connect gbrain. (gstack)",
           "path": "setup-gbrain/SKILL.md"
         },
         {
@@ -295,17 +315,17 @@
         },
         {
           "name": "sync-gbrain",
-          "description": "Keep gbrain current with this repo's code and refresh agent search guidance in CLAUDE.md and AGENTS.md. Use for: sync gbrain, refresh gbrain, reindex repo. (gstack)",
+          "description": "Keep gbrain current with this repo and refresh agent search guidance in CLAUDE.md and AGENTS.md. Use for: sync gbrain, refresh gbrain, reindex repo. (gstack)",
           "path": "sync-gbrain/SKILL.md"
         },
         {
           "name": "test-audit",
-          "description": "Find low-value or duplicate tests and the test-only code they keep alive. Use for: audit the test suite, find low-value tests. (gstack)",
+          "description": "Find low-value or duplicate tests and the test-only code they keep alive. Report-only unless you approve a batch. Use for: audit the test suite. (gstack)",
           "path": "test-audit/SKILL.md"
         },
         {
           "name": "ubicloud",
-          "description": "Run a heavy suite, build or eval on an ephemeral 16-vCPU Ubicloud VM: TTL-named VMs, a reaper, quota preflight and a hang watchdog. Use for: run on ubicloud, ubicloud vm, remote test run. (gstack)",
+          "description": "Run a suite, build or eval on an ephemeral 4-vCPU Ubicloud VM with reaper and watchdog. Use for: run on ubicloud, ubicloud vm, remote test run. (gstack)",
           "path": "ubicloud/SKILL.md"
         },
         {
@@ -315,13 +335,13 @@
         },
         {
           "name": "write-skill",
-          "description": "Write a new agent skill or improve one without bloat: the edit ladder, levels, drift and size checks, full diets. Use for: write a skill, improve this skill. (gstack)",
+          "description": "Write or slim an agent skill without bloat: edit ladder, levels, drift and size checks, full diets. Use for: write a skill, improve this skill. (gstack)",
           "path": "write-skill/SKILL.md"
         }
       ]
     },
     "pstack": {
-      "commit": "ee0b0d82edfc0b352f78943a4703b7866d0f98e6",
+      "commit": "65f7ce609b20660d4aee5dd5bd748df433459a0c",
       "skills": [
         {
           "name": "architect",
@@ -417,6 +437,11 @@
           "name": "no-comments",
           "description": "Spawn Comment Sicko, fix accepted findings, and offer encodings for claimed constraints.",
           "path": "pstack/skills/no-comments/SKILL.md"
+        },
+        {
+          "name": "no-prose",
+          "description": "Audit unstructured agent-facing prose, replace enforceable rules with code, types, lints, and tests, and prune remaining text by blinded ablation. Use for /no-prose.",
+          "path": "pstack/skills/no-prose/SKILL.md"
         },
         {
           "name": "poteto-help",
@@ -621,7 +646,7 @@
       ]
     },
     "pocock": {
-      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+      "commit": "4cf254eb8ad1036500595515332f8b3030c25cce",
       "skills": [
         {
           "name": "ask-matt",
