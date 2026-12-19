@@ -23,15 +23,15 @@ export function writeJson(file, value) {
 
 export function loadConfig() {
   const { packs } = readJson(path.join(ROOT, 'config', 'packs.json'));
-  const { groups, useCases } = readJson(path.join(ROOT, 'config', 'use-cases.json'));
-  return { packs, groups, useCases };
+  const { groups, flows = [], useCases } = readJson(path.join(ROOT, 'config', 'use-cases.json'));
+  return { packs, groups, flows, useCases };
 }
 
 /** Copy the config the website needs into site/data so the site never reads config/. */
 export function syncConfigToSite() {
-  const { packs, groups, useCases } = loadConfig();
+  const { packs, groups, flows, useCases } = loadConfig();
   writeJson(path.join(DATA, 'packs.json'), { packs });
-  writeJson(path.join(DATA, 'use-cases.json'), { groups, useCases });
+  writeJson(path.join(DATA, 'use-cases.json'), { groups, flows, useCases });
 }
 
 /** Minimal frontmatter reader: handles `key: value`, quoted values and `>-` / `|` blocks. */
