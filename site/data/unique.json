@@ -1,132 +1,132 @@
 {
-  "ratedAt": "2026-12-16T02:31:51.759Z",
+  "ratedAt": "2026-12-19T07:34:54.295Z",
   "packs": {
     "gstack": [
       {
         "skill": "digital-twin",
-        "reason": "Tests external APIs, webhooks, OAuth, billing, and email without live keys or mocks."
+        "reason": "Tests external APIs, webhooks, OAuth, billing, email, and multi-service workers without live keys or mocks."
       },
       {
         "skill": "eval-plan",
-        "reason": "Preregisters a paid eval with bars, arms, decoys, stop rules, and a spend-gated pilot."
+        "reason": "Preregisters a paid eval with bars, arms, decoys, stop rules, dry run, and priced pilot gating."
       },
       {
         "skill": "ios-qa",
-        "reason": "Runs live-device QA for SwiftUI iPhone and iPad apps on real hardware."
+        "reason": "Runs live-device QA for SwiftUI iPhone and iPad apps, which no other pack covers."
       },
       {
-        "skill": "design-taste",
-        "reason": "Measures a URL or image into a taste specimen canvas with verified tokens and DESIGN.md."
-      },
-      {
-        "skill": "design-motion",
-        "reason": "Animates UI in code or loops an approved design as MP4/GIF."
+        "skill": "make-pdf",
+        "reason": "Converts markdown into a PDF in one command, avoiding ReportLab, WeasyPrint, or fpdf."
       },
       {
         "skill": "diagram",
-        "reason": "Turns English or mermaid into source, editable .excalidraw, and rendered SVG/PNG."
+        "reason": "Turns English or mermaid into editable Excalidraw source plus rendered SVG and PNG."
+      },
+      {
+        "skill": "scrape",
+        "reason": "Pulls data from web pages through a real signed-in browser session."
       },
       {
         "skill": "runaway-stopper",
-        "reason": "Finds runaway Capy threads and subagents, stops or rotates them, and prevents repeats."
+        "reason": "Observes subagent spend and stalls, then stops or rotates stuck jobs safely."
       },
       {
-        "skill": "ubicloud",
-        "reason": "Runs a suite, build, or eval on an ephemeral 4-vCPU Ubicloud VM with reaper and watchdog."
+        "skill": "ci-audit",
+        "reason": "Audits GitHub Actions speed, critical path, runner spend, cache, concurrency, and VM defaults."
       }
     ],
     "pstack": [
       {
-        "skill": "statechart",
-        "reason": "Checks TLA+ models with TLC or Lean proofs and renders Mermaid bug paths and proof diagrams."
+        "skill": "create-formal-verification-skill",
+        "reason": "Generates project-local formal verification skills using TLA+ or Lean; no other pack offers formal verification."
       },
       {
-        "skill": "create-formal-verification-skill",
-        "reason": "Generates a project-local skill that formally verifies high-risk code in any language."
+        "skill": "statechart",
+        "reason": "Checks TLA+ models with TLC or Lean proofs and renders Mermaid diagrams; unique formal-methods tooling."
       },
       {
         "skill": "make-bot-ui",
-        "reason": "Builds custom UI pages or dashboards that wake a Grok Bot through a webhook."
+        "reason": "Builds custom UI that wakes a Grok Bot via webhook; no other pack has bot-webhook UI."
       },
       {
         "skill": "ketchup-video",
-        "reason": "Produces a short subtitled slide video summarizing chat changes and waiting calls."
+        "reason": "Produces a subtitled slide video catch-up; no other pack generates video recaps."
       },
       {
-        "skill": "show-me-your-work",
-        "reason": "Maintains a TSV decision log with evidence for long-running or unattended work."
+        "skill": "no-comments",
+        "reason": "Spawns Comment Sicko to audit and fix comments; no other pack has comment-focused auditing."
       },
       {
-        "skill": "reframe",
-        "reason": "Rewrites a description using expert vocabulary borrowed from neighboring fields."
+        "skill": "no-prose",
+        "reason": "Audits agent-facing prose and replaces it with enforceable code, types, and lints; unique prose-reduction workflow."
       },
       {
         "skill": "arena",
-        "reason": "Runs parallel task candidates, picks a base, and grafts losers' strongest parts into it."
+        "reason": "Runs parallel candidates and grafts losers' strongest parts into a chosen base; unique competitive synthesis."
       },
       {
         "skill": "blast-radius",
-        "reason": "Finds cross-codebase breakage risks and proves the safety assumption by running real code."
+        "reason": "Finds cross-system breakage risk and proves safety by running real code; unique impact-proof workflow."
       }
     ],
     "pocock": [
       {
-        "skill": "wizard",
-        "reason": "Generates an interactive bash wizard for human-only provisioning, credential, or CI steps; no other pack builds such wizards."
-      },
-      {
-        "skill": "wayfinder",
-        "reason": "Maps very large work as decision tickets on an issue tracker and resolves them one at a time."
-      },
-      {
-        "skill": "triage",
-        "reason": "Runs issues and external PRs through a triage state machine, verifies them, and writes agent-ready briefs."
-      },
-      {
         "skill": "to-questionnaire",
-        "reason": "Turns an unanswerable decision into a questionnaire for someone else to complete."
+        "reason": "Turns an unanswerable decision into a questionnaire for someone else; no other pack does this."
+      },
+      {
+        "skill": "wizard",
+        "reason": "Generates an interactive bash wizard for human-only provisioning steps; no other pack builds such wizards."
+      },
+      {
+        "skill": "pr",
+        "reason": "Writes a pull-request body; no other pack has a dedicated PR-description skill."
       },
       {
         "skill": "prototype",
-        "reason": "Builds a throwaway prototype specifically to test a state model or logic design question."
-      },
-      {
-        "skill": "improve-codebase-architecture",
-        "reason": "Scans for module-deepening opportunities, presents an HTML report, then grills the chosen improvement."
-      },
-      {
-        "skill": "to-tickets",
-        "reason": "Breaks plans into tracer-bullet tickets with explicit blocking edges and publishes them to a tracker."
+        "reason": "Builds a throwaway prototype to answer a design question; no other pack offers this."
       },
       {
         "skill": "research",
-        "reason": "Investigates a question against primary sources and captures findings as a Markdown file in the repo."
+        "reason": "Investigates a question against high-trust primary sources and writes findings to Markdown; unique."
+      },
+      {
+        "skill": "wayfinder",
+        "reason": "Maps a huge work chunk as decision tickets on an issue tracker; no equivalent elsewhere."
+      },
+      {
+        "skill": "triage",
+        "reason": "Moves issues and external PRs through a triage state machine and writes agent-ready briefs; unique."
+      },
+      {
+        "skill": "improve-codebase-architecture",
+        "reason": "Scans for deepening opportunities, presents an HTML report, then grills the chosen one; unique."
       }
     ],
     "addy": [
       {
         "skill": "accessibility-engineering",
-        "reason": "Audits and remediates WCAG 2.2 AA violations; no other pack has an accessibility conformance skill."
+        "reason": "Audits and remediates WCAG 2.2 AA conformance; no other pack has an accessibility-specific audit or remediation skill."
       },
       {
         "skill": "security-and-hardening",
-        "reason": "Hardens code against vulnerabilities and audits input, auth, and storage; other packs only offer destructive-command safety."
+        "reason": "Hardens code against vulnerabilities and audits input, auth, and storage; other packs only guard destructive commands."
       },
       {
         "skill": "observability-and-instrumentation",
-        "reason": "Adds logging, metrics, tracing, and alerting to production code; no other pack instruments runtime behavior."
+        "reason": "Adds logging, metrics, tracing, and alerting to production code; no other pack instruments applications."
       },
       {
         "skill": "constraint-driven-development",
-        "reason": "Turns a project's quality bar into a written contract that prevents agents from silently lowering standards."
-      },
-      {
-        "skill": "performance-optimization",
-        "reason": "Optimizes frontend, backend, query, and database performance; other packs only benchmark or vet measurements."
+        "reason": "Turns the project's quality bar into a written contract that stops agents lowering it; no equivalent."
       },
       {
         "skill": "ci-cd-and-automation",
-        "reason": "Sets up and modifies CI/CD pipelines and quality gates; other packs audit or configure deployment but not pipeline automation."
+        "reason": "Sets up CI/CD pipelines and quality gates; gstack's ci-audit only audits existing Actions, not builds pipelines."
+      },
+      {
+        "skill": "idea-refine",
+        "reason": "Refines vague ideas through structured divergent and convergent thinking; other packs sharpen tasks or grill plans."
       }
     ]
   }

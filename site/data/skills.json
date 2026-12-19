@@ -1,7 +1,7 @@
 {
   "packs": {
     "gstack": {
-      "commit": "6bcda130f10340fa84911fddfbcbe4474f95b8df",
+      "commit": "919b0d549f12725ac7c5fcc0931e1345308a1f46",
       "skills": [
         {
           "name": "autoplan",
@@ -52,6 +52,11 @@
           "name": "codex",
           "description": "OpenAI Codex CLI wrapper: three modes. Use for: codex review, second opinion, outside voice challenge. (gstack)",
           "path": "codex/SKILL.md"
+        },
+        {
+          "name": "complexity-killer",
+          "description": "Rank safe simplifications across CI, hooks, rules, and docs: cost, harm, safe cut, and rollback. Read-only. (gstack)",
+          "path": "complexity-killer/SKILL.md"
         },
         {
           "name": "context-restore",
@@ -280,7 +285,7 @@
         },
         {
           "name": "runaway-stopper",
-          "description": "Find runaway Capy threads and subagents, stop or rotate them safely, and prevent repeats. Use for: find runaway threads, stop runaway jobs. (gstack)",
+          "description": "Observe Capy thread/subagent spend and stalls; stop or rotate stuck jobs safely. Use for: find runaway threads, stop runaway jobs. (gstack)",
           "path": "runaway-stopper/SKILL.md"
         },
         {
@@ -341,7 +346,7 @@
       ]
     },
     "pstack": {
-      "commit": "65f7ce609b20660d4aee5dd5bd748df433459a0c",
+      "commit": "37a77f767cd0a409a746e00bff005f6a9166d218",
       "skills": [
         {
           "name": "architect",
@@ -646,7 +651,7 @@
       ]
     },
     "pocock": {
-      "commit": "4cf254eb8ad1036500595515332f8b3030c25cce",
+      "commit": "349eb107553f051004ac8fb48323ba4e0e804193",
       "skills": [
         {
           "name": "ask-matt",
