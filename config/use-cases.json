@@ -1,37 +1,276 @@
 {
   "groups": [
-    { "id": "define", "label": "Define" },
-    { "id": "build", "label": "Build" },
-    { "id": "verify", "label": "Verify" },
-    { "id": "ship", "label": "Ship" },
-    { "id": "agent-ops", "label": "Agent ops" }
+    {
+      "id": "define",
+      "step": 1,
+      "label": "Define",
+      "summary": "Turn a rough idea into a clear spec, task list, and design before writing code."
+    },
+    {
+      "id": "build",
+      "step": 2,
+      "label": "Build",
+      "summary": "Implement features, UI, and clean contracts without adding unnecessary complexity."
+    },
+    {
+      "id": "verify",
+      "step": 3,
+      "label": "Verify",
+      "summary": "Test, debug, review, and harden the code before it ships."
+    },
+    {
+      "id": "ship",
+      "step": 4,
+      "label": "Ship",
+      "summary": "Land PRs, deploy safely, migrate legacy systems, and document decisions."
+    },
+    {
+      "id": "agent-ops",
+      "step": null,
+      "crossCutting": true,
+      "label": "Always-on guardrails & session tools",
+      "summary": "Cross-cutting safety rules, discipline, multi-agent runs, and context handoffs you can use at any stage."
+    }
+  ],
+  "flows": [
+    {
+      "id": "new-feature",
+      "label": "Build a new feature",
+      "description": "Start from a rough idea, lock down the spec and plan, build it, verify it, and open a clean PR.",
+      "steps": [
+        "clarify-requirements",
+        "write-spec",
+        "plan-and-breakdown",
+        "architecture-domain-design",
+        "implement-feature",
+        "unit-testing-tdd",
+        "code-review",
+        "git-pr-workflow"
+      ]
+    },
+    {
+      "id": "fix-bug",
+      "label": "Fix a bug",
+      "description": "Trace the root cause first, lock the fix with a regression test, then review and commit.",
+      "steps": [
+        "debugging",
+        "unit-testing-tdd",
+        "code-review",
+        "git-pr-workflow"
+      ]
+    },
+    {
+      "id": "ship-harden",
+      "label": "Harden & ship",
+      "description": "Run real-browser checks, audit security and speed, deploy safely, and update docs.",
+      "steps": [
+        "browser-qa",
+        "security",
+        "performance",
+        "ci-cd-deploy",
+        "docs-writing"
+      ]
+    },
+    {
+      "id": "agent-safety",
+      "label": "Keep Claude on track",
+      "description": "Cross-cutting skills to block dangerous commands, stop corner-cutting, manage context, or run agents in parallel.",
+      "steps": [
+        "destructive-command-guardrails",
+        "anti-excuse-discipline",
+        "context-memory",
+        "parallel-multi-agent"
+      ]
+    }
   ],
   "useCases": [
-    { "id": "clarify-requirements", "group": "define", "label": "Clarify requirements", "description": "Interview the user or stress-test an idea before anything is built.", "keywords": ["interview", "grill", "idea", "requirements", "product"] },
-    { "id": "write-spec", "group": "define", "label": "Write a spec", "description": "Turn a conversation or idea into a written spec or PRD.", "keywords": ["spec", "prd", "requirements document"] },
-    { "id": "plan-and-breakdown", "group": "define", "label": "Plan and break down tasks", "description": "Order work into tasks or tickets and plan multi-step or multi-session efforts.", "keywords": ["plan", "tickets", "tasks", "roadmap"] },
-    { "id": "architecture-domain-design", "group": "define", "label": "Architecture and domain design", "description": "Module structure, types, domain models and design trade-offs before coding.", "keywords": ["architecture", "design", "domain", "modules", "types"] },
+    {
+      "id": "clarify-requirements",
+      "group": "define",
+      "label": "Clarify requirements",
+      "description": "Use when you have a rough idea and want Claude to interview you and expose gaps before writing code.",
+      "example": "Ask me hard questions about this feature idea until there are no ambiguities left.",
+      "keywords": ["interview", "grill", "idea", "requirements", "product"]
+    },
+    {
+      "id": "write-spec",
+      "group": "define",
+      "label": "Write a spec",
+      "description": "Use after clarifying an idea to turn your decisions into a written PRD or technical spec.",
+      "example": "Turn what we just agreed on into a clear spec with scope, edge cases, and acceptance criteria.",
+      "keywords": ["spec", "prd", "requirements document"]
+    },
+    {
+      "id": "plan-and-breakdown",
+      "group": "define",
+      "label": "Plan and break down tasks",
+      "description": "Use when a feature is too big for one prompt and needs to be split into ordered tasks or tickets.",
+      "example": "Break this spec into small, ordered implementation steps we can finish one by one.",
+      "keywords": ["plan", "tickets", "tasks", "roadmap"]
+    },
+    {
+      "id": "architecture-domain-design",
+      "group": "define",
+      "label": "Architecture and domain design",
+      "description": "Use before coding to decide high-level module structure, data/domain models, and key design trade-offs.",
+      "example": "How should we structure the modules and core domain types before we start implementing?",
+      "keywords": ["architecture", "design", "domain", "modules", "types"]
+    },
 
-    { "id": "ui-design-build", "group": "build", "label": "UI design and build", "description": "Design, prototype and build user interfaces.", "keywords": ["ui", "frontend", "design", "css", "components"] },
-    { "id": "accessibility", "group": "build", "label": "Accessibility", "description": "Audit and fix accessibility problems such as WCAG conformance.", "keywords": ["a11y", "wcag", "screen reader"] },
-    { "id": "refactor-simplify", "group": "build", "label": "Refactor and simplify", "description": "Reduce complexity and diff size without changing behavior.", "keywords": ["refactor", "simplify", "cleanup", "dead code"] },
-    { "id": "api-interface-design", "group": "build", "label": "API and interface design", "description": "Design stable APIs, contracts and module boundaries.", "keywords": ["api", "interface", "contract", "boundary"] },
+    {
+      "id": "implement-feature",
+      "group": "build",
+      "label": "Implement a feature",
+      "description": "Use when you already have a spec or ticket list and want Claude to write the feature code end-to-end.",
+      "example": "Implement ticket #12 following the spec and existing codebase conventions.",
+      "keywords": ["implement", "build", "feature", "code", "execute", "ticket"]
+    },
+    {
+      "id": "ui-design-build",
+      "group": "build",
+      "label": "UI design and build",
+      "description": "Use when designing, prototyping, or building frontend layouts, components, and visual styling.",
+      "example": "Design and build a responsive settings page that matches our visual style.",
+      "keywords": ["ui", "frontend", "design", "css", "components"]
+    },
+    {
+      "id": "accessibility",
+      "group": "build",
+      "label": "Accessibility",
+      "description": "Use when checking or fixing keyboard navigation, screen-reader labels, contrast, and WCAG issues.",
+      "example": "Audit this form for WCAG issues and fix keyboard focus and ARIA labels.",
+      "keywords": ["a11y", "wcag", "screen reader"]
+    },
+    {
+      "id": "refactor-simplify",
+      "group": "build",
+      "label": "Refactor and simplify",
+      "description": "Use when code works but is messy or over-engineered and you want a smaller, cleaner diff with identical behavior.",
+      "example": "Simplify this module and remove dead code without changing how it behaves.",
+      "keywords": ["refactor", "simplify", "cleanup", "dead code"]
+    },
+    {
+      "id": "api-interface-design",
+      "group": "build",
+      "label": "API and interface design",
+      "description": "Use while building endpoints, SDKs, or public contracts that external callers must rely on stably.",
+      "example": "Design the REST/RPC request and response schema and error contract for this service.",
+      "keywords": ["api", "interface", "contract", "boundary", "schema", "endpoint"]
+    },
 
-    { "id": "unit-testing-tdd", "group": "verify", "label": "Unit testing and TDD", "description": "Write tests first, regression tests and good test practice.", "keywords": ["tdd", "tests", "unit", "regression"] },
-    { "id": "browser-qa", "group": "verify", "label": "Real-browser QA", "description": "Test running apps end to end in a real browser or by driving the app like a user.", "keywords": ["e2e", "browser", "qa", "playwright", "devtools"] },
-    { "id": "debugging", "group": "verify", "label": "Debugging", "description": "Find root causes of bugs and failures systematically.", "keywords": ["bug", "debug", "root cause", "failure"] },
-    { "id": "code-review", "group": "verify", "label": "Code review", "description": "Review diffs and pull requests, including adversarial or multi-model review.", "keywords": ["review", "diff", "pr", "adversarial"] },
-    { "id": "security", "group": "verify", "label": "Security", "description": "Find and fix vulnerabilities and harden code.", "keywords": ["security", "owasp", "vulnerability", "auth"] },
-    { "id": "performance", "group": "verify", "label": "Performance", "description": "Measure, profile and improve speed or resource use.", "keywords": ["performance", "benchmark", "profiling", "speed"] },
+    {
+      "id": "unit-testing-tdd",
+      "group": "verify",
+      "label": "Unit testing and TDD",
+      "description": "Use when writing tests before code (red-green-refactor) or adding regression tests for a change.",
+      "example": "Write a failing test for this edge case first, then make it pass.",
+      "keywords": ["tdd", "tests", "unit", "regression"]
+    },
+    {
+      "id": "browser-qa",
+      "group": "verify",
+      "label": "Real-browser QA",
+      "description": "Use when you want Claude to open and click through your running web app like a real user to catch UI bugs.",
+      "example": "Open the local app in a browser, test the checkout flow, and report anything broken.",
+      "keywords": ["e2e", "browser", "qa", "playwright", "devtools"]
+    },
+    {
+      "id": "debugging",
+      "group": "verify",
+      "label": "Debugging",
+      "description": "Use when something is throwing errors, failing tests, or misbehaving and you want systematic root-cause diagnosis.",
+      "example": "Reproduce this crash, isolate the root cause, and avoid guesswork patches.",
+      "keywords": ["bug", "debug", "root cause", "failure"]
+    },
+    {
+      "id": "code-review",
+      "group": "verify",
+      "label": "Code review",
+      "description": "Use before merging to check your diff or PR for bugs, standards violations, or missed spec requirements.",
+      "example": "Review my branch diff against main like a strict senior engineer.",
+      "keywords": ["review", "diff", "pr", "adversarial"]
+    },
+    {
+      "id": "security",
+      "group": "verify",
+      "label": "Security",
+      "description": "Use when auditing auth, input handling, secrets, or dependencies for vulnerabilities before shipping.",
+      "example": "Check this API and auth flow for injection, privilege escalation, or OWASP risks.",
+      "keywords": ["security", "owasp", "vulnerability", "auth"]
+    },
+    {
+      "id": "performance",
+      "group": "verify",
+      "label": "Performance",
+      "description": "Use when an app or query is slow and you want to profile, benchmark, and cut latency or memory use.",
+      "example": "Profile this endpoint, find the bottleneck, and verify the speedup with a benchmark.",
+      "keywords": ["performance", "benchmark", "profiling", "speed"]
+    },
 
-    { "id": "ci-cd-deploy", "group": "ship", "label": "CI/CD and deploy", "description": "Pipelines, release checklists, deploys and post-deploy monitoring.", "keywords": ["ci", "cd", "deploy", "release", "launch", "canary"] },
-    { "id": "git-pr-workflow", "group": "ship", "label": "Git and PR workflow", "description": "Commits, branches, pull request descriptions and changelogs.", "keywords": ["git", "commit", "pr", "changelog"] },
-    { "id": "migrations-deprecation", "group": "ship", "label": "Migrations and deprecation", "description": "Remove old systems, migrate callers or data safely.", "keywords": ["migration", "deprecation", "legacy"] },
-    { "id": "docs-writing", "group": "ship", "label": "Docs and writing", "description": "Documentation, ADRs, technical writing and prose quality.", "keywords": ["docs", "documentation", "adr", "writing"] },
+    {
+      "id": "ci-cd-deploy",
+      "group": "ship",
+      "label": "CI/CD and deploy",
+      "description": "Use when setting up release checklists, CI pipelines, production deploys, or post-launch monitoring.",
+      "example": "Run the pre-release checklist, deploy to production, and watch for errors.",
+      "keywords": ["ci", "cd", "deploy", "release", "launch", "canary"]
+    },
+    {
+      "id": "git-pr-workflow",
+      "group": "ship",
+      "label": "Git and PR workflow",
+      "description": "Use when organizing commits, managing branches, writing clear PR descriptions, or generating changelogs.",
+      "example": "Clean up my commits and draft a concise PR summary with test notes.",
+      "keywords": ["git", "commit", "pr", "changelog"]
+    },
+    {
+      "id": "migrations-deprecation",
+      "group": "ship",
+      "label": "Migrations and deprecation",
+      "description": "Use when retiring old code, migrating data schemas, or moving callers off a legacy system safely.",
+      "example": "Plan a zero-downtime migration from the v1 table to v2 and deprecate old callers.",
+      "keywords": ["migration", "deprecation", "legacy"]
+    },
+    {
+      "id": "docs-writing",
+      "group": "ship",
+      "label": "Docs and writing",
+      "description": "Use when writing READMEs, ADRs, glossaries, or user-facing technical docs after decisions settle.",
+      "example": "Write an ADR recording why we chose this architecture and update the README.",
+      "keywords": ["docs", "documentation", "adr", "writing"]
+    },
 
-    { "id": "parallel-multi-agent", "group": "agent-ops", "label": "Parallel and multi-model agents", "description": "Run several agents or models in parallel and merge or compare results.", "keywords": ["parallel", "swarm", "subagents", "multi-model"] },
-    { "id": "destructive-command-guardrails", "group": "agent-ops", "label": "Guardrails against destructive commands", "description": "Hooks or rules that stop the agent from running dangerous commands.", "keywords": ["guardrail", "safety", "hooks", "destructive"] },
-    { "id": "anti-excuse-discipline", "group": "agent-ops", "label": "Anti-excuse discipline", "description": "Keep the agent from cutting corners, skipping verification or lowering the quality bar.", "keywords": ["discipline", "verification", "quality bar", "rationalization"] },
-    { "id": "context-memory", "group": "agent-ops", "label": "Context and memory management", "description": "Handoffs, saved context, memory and managing the context window.", "keywords": ["context", "memory", "handoff", "recall"] }
+    {
+      "id": "parallel-multi-agent",
+      "group": "agent-ops",
+      "label": "Parallel and multi-model agents",
+      "description": "Use anytime you want to split work across multiple subagents or compare answers from different models.",
+      "example": "Run security and performance reviews in parallel subagents and merge the findings.",
+      "keywords": ["parallel", "swarm", "subagents", "multi-model"]
+    },
+    {
+      "id": "destructive-command-guardrails",
+      "group": "agent-ops",
+      "label": "Guardrails against destructive commands",
+      "description": "Use as an always-on safety net to block dangerous shell commands (like force-push or rm -rf) before they run.",
+      "example": "Stop Claude from running destructive git, database, or filesystem commands without approval.",
+      "keywords": ["guardrail", "safety", "hooks", "destructive"]
+    },
+    {
+      "id": "anti-excuse-discipline",
+      "group": "agent-ops",
+      "label": "Anti-excuse discipline",
+      "description": "Use when Claude tends to declare 'done' too early, skip running tests, or hand-wave failing edge cases.",
+      "example": "Require real command output and passing tests before claiming any task is complete.",
+      "keywords": ["discipline", "verification", "quality bar", "rationalization"]
+    },
+    {
+      "id": "context-memory",
+      "group": "agent-ops",
+      "label": "Context and memory management",
+      "description": "Use during long sessions to compact progress into a handoff doc, save key facts, or keep context clean.",
+      "example": "Summarize our current state and next steps into a handoff doc for a fresh session.",
+      "keywords": ["context", "memory", "handoff", "recall"]
+    }
   ]
 }

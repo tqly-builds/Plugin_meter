@@ -34,7 +34,9 @@ export function buildRatingMessages({ packs, useCases, skillsByPack }) {
   const packBlocks = packs
     .map((p) => `<pack id="${p.id}" name="${p.name}">\n${skillLines(skillsByPack[p.id], DESC_LIMIT_RATING)}\n</pack>`)
     .join('\n\n');
-  const useCaseLines = useCases.map((u) => `- ${u.id}: ${u.label}. ${u.description}`).join('\n');
+  const useCaseLines = useCases
+    .map((u) => `- ${u.id}: ${u.label}. ${u.description}${u.example ? ` (Example: "${u.example}")` : ''}`)
+    .join('\n');
 
   const user = `Rate every pack on every use case, 0 to 5 stars, RELATIVE to the other packs for that use case.
 

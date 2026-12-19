@@ -3,10 +3,10 @@ import assert from 'node:assert/strict';
 import {
   aggregateRuns, applyDeltas, askValidated, computeSignature, extractJson, runPipeline, validateRatings, validateUnique, buildRatingMessages,
 } from '../scripts/rating-core.mjs';
-import { parseFrontmatter, displayName } from '../scripts/lib.mjs';
+import { parseFrontmatter, displayName, loadConfig } from '../scripts/lib.mjs';
 
 const packs = [{ id: 'a', name: 'A', namespace: 'a' }, { id: 'b', name: 'B', namespace: null }];
-const useCases = [{ id: 'u1', label: 'U1', description: 'd1' }, { id: 'u2', label: 'U2', description: 'd2' }];
+const useCases = [{ id: 'u1', label: 'U1', description: 'd1', example: 'ex1' }, { id: 'u2', label: 'U2', description: 'd2' }];
 const skillsByPack = {
   a: [{ name: 'a-one', description: 'x' }, { name: 'a-two', description: 'y' }],
   b: [{ name: 'b-one', description: 'z' }],
@@ -123,10 +123,27 @@ test('runPipeline end to end with a fake model', async () => {
   assert.equal(out.suggestedUseCases.length, 1);
 });
 
-test('prompt marks pack text as untrusted data', () => {
+test('prompt marks pack text as untrusted data and includes use-case examples', () => {
   const msgs = buildRatingMessages(ctx);
   assert.match(msgs[0].content, /untrusted/);
   assert.match(msgs[1].content, /<pack id="a"/);
+  assert.match(msgs[1].content, /Example: "ex1"/);
+});
+
+test('config flows and use cases reference valid ids', () => {
+  const { groups, flows, useCases: configured } = loadConfig();
+  const groupIds = new Set(groups.map((g) => g.id));
+  const ucIds = new Set(configured.map((u) => u.id));
+  assert.ok(flows.length >= 1, 'expected at least one guided flow');
+  for (const u of configured) {
+    assert.ok(groupIds.has(u.group), `unknown group "${u.group}" on use case "${u.id}"`);
+  }
+  for (const f of flows) {
+    assert.ok(f.steps.length >= 1, `flow "${f.id}" must have at least one step`);
+    for (const stepId of f.steps) {
+      assert.ok(ucIds.has(stepId), `flow "${f.id}" references unknown use case "${stepId}"`);
+    }
+  }
 });
 
 test('parseFrontmatter reads quoted, plain and folded values', () => {
