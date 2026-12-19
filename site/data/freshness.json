@@ -1,24 +1,24 @@
 {
-  "checkedAt": "2026-12-18T11:16:37.380Z",
+  "checkedAt": "2026-12-19T10:44:55.123Z",
   "packs": {
     "gstack": {
-      "stars": 144747,
-      "forks": 21465,
-      "openIssues": 66,
+      "stars": 144925,
+      "forks": 21476,
+      "openIssues": 62,
       "license": "MIT",
       "archived": false,
-      "lastChange": "2026-12-18T09:17:44Z",
+      "lastChange": "2026-12-19T05:06:27Z",
       "lastChangeScope": "whole repo",
-      "lastCommitUrl": "https://github.com/garrytan/gstack/commit/f830ed8960a2407bd74e34d0b4d3fb7458d6ac0c",
+      "lastCommitUrl": "https://github.com/garrytan/gstack/commit/919b0d549f12725ac7c5fcc0931e1345308a1f46",
       "lastRelease": {
-        "tag": "v1.113.0.0",
-        "publishedAt": "2026-12-18T02:03:50Z",
-        "url": "https://github.com/garrytan/gstack/releases/tag/v1.113.0.0"
+        "tag": "v1.113.1.0",
+        "publishedAt": "2026-12-18T21:24:00Z",
+        "url": "https://github.com/garrytan/gstack/releases/tag/v1.113.1.0"
       }
     },
     "pstack": {
-      "stars": 26105,
-      "forks": 2973,
+      "stars": 26307,
+      "forks": 3002,
       "openIssues": 816,
       "license": null,
       "archived": false,
@@ -28,14 +28,14 @@
       "lastRelease": null
     },
     "pocock": {
-      "stars": 351423,
-      "forks": 29793,
-      "openIssues": 231,
+      "stars": 352509,
+      "forks": 29899,
+      "openIssues": 227,
       "license": "MIT",
       "archived": false,
-      "lastChange": "2026-12-17T09:23:43Z",
+      "lastChange": "2026-12-19T08:54:59Z",
       "lastChangeScope": "whole repo",
-      "lastCommitUrl": "https://github.com/mattpocock/skills/commit/61703f8f71d668e40369940cc95e0d758d02e67b",
+      "lastCommitUrl": "https://github.com/mattpocock/skills/commit/6634aff3416b6cd9cc6ac825ab68349096ff35eb",
       "lastRelease": {
         "tag": "v1.3.2",
         "publishedAt": "2026-10-29T10:27:41Z",
@@ -43,9 +43,9 @@
       }
     },
     "addy": {
-      "stars": 125554,
-      "forks": 13094,
-      "openIssues": 141,
+      "stars": 125692,
+      "forks": 13110,
+      "openIssues": 143,
       "license": "MIT",
       "archived": false,
       "lastChange": "2026-12-03T05:46:18Z",
