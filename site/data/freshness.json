@@ -1,15 +1,15 @@
 {
-  "checkedAt": "2026-12-19T10:44:55.123Z",
+  "checkedAt": "2026-12-20T10:47:58.511Z",
   "packs": {
     "gstack": {
-      "stars": 144925,
-      "forks": 21476,
-      "openIssues": 62,
+      "stars": 145060,
+      "forks": 21474,
+      "openIssues": 69,
       "license": "MIT",
       "archived": false,
-      "lastChange": "2026-12-19T05:06:27Z",
+      "lastChange": "2026-12-20T09:44:03Z",
       "lastChangeScope": "whole repo",
-      "lastCommitUrl": "https://github.com/garrytan/gstack/commit/919b0d549f12725ac7c5fcc0931e1345308a1f46",
+      "lastCommitUrl": "https://github.com/garrytan/gstack/commit/32823ad176ba2b5b71788cb9e6f84dbd780b72c9",
       "lastRelease": {
         "tag": "v1.113.1.0",
         "publishedAt": "2026-12-18T21:24:00Z",
@@ -17,9 +17,9 @@
       }
     },
     "pstack": {
-      "stars": 26307,
-      "forks": 3002,
-      "openIssues": 816,
+      "stars": 26525,
+      "forks": 3033,
+      "openIssues": 817,
       "license": null,
       "archived": false,
       "lastChange": "2026-12-04T02:00:21Z",
@@ -28,9 +28,9 @@
       "lastRelease": null
     },
     "pocock": {
-      "stars": 352509,
-      "forks": 29899,
-      "openIssues": 227,
+      "stars": 353401,
+      "forks": 29945,
+      "openIssues": 230,
       "license": "MIT",
       "archived": false,
       "lastChange": "2026-12-19T08:54:59Z",
@@ -43,18 +43,18 @@
       }
     },
     "addy": {
-      "stars": 125692,
-      "forks": 13110,
-      "openIssues": 143,
+      "stars": 125849,
+      "forks": 13123,
+      "openIssues": 115,
       "license": "MIT",
       "archived": false,
-      "lastChange": "2026-12-03T05:46:18Z",
+      "lastChange": "2026-12-19T18:46:24Z",
       "lastChangeScope": "whole repo",
-      "lastCommitUrl": "https://github.com/addyosmani/agent-skills/commit/57d90c8b288b6d87787e6451f24af6e095ef4488",
+      "lastCommitUrl": "https://github.com/addyosmani/agent-skills/commit/6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
       "lastRelease": {
-        "tag": "0.6.19",
-        "publishedAt": "2026-12-03T05:46:21Z",
-        "url": "https://github.com/addyosmani/agent-skills/releases/tag/0.6.19"
+        "tag": "0.6.20",
+        "publishedAt": "2026-12-19T18:46:27Z",
+        "url": "https://github.com/addyosmani/agent-skills/releases/tag/0.6.20"
       }
     }
   }
