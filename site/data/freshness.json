@@ -1,15 +1,15 @@
 {
-  "checkedAt": "2026-12-21T12:56:47.848Z",
+  "checkedAt": "2026-12-22T12:40:20.139Z",
   "packs": {
     "gstack": {
-      "stars": 145214,
-      "forks": 21487,
-      "openIssues": 71,
+      "stars": 145360,
+      "forks": 21500,
+      "openIssues": 86,
       "license": "MIT",
       "archived": false,
-      "lastChange": "2026-12-21T12:09:55Z",
+      "lastChange": "2026-12-22T08:32:06Z",
       "lastChangeScope": "whole repo",
-      "lastCommitUrl": "https://github.com/garrytan/gstack/commit/814dd5a49c6e515d22c3c9a48a0acb37d05a4ad0",
+      "lastCommitUrl": "https://github.com/garrytan/gstack/commit/7a96b7f1c4ceb4474318f07cd7f5f41dbb9e4f33",
       "lastRelease": {
         "tag": "v1.113.1.0",
         "publishedAt": "2026-12-18T21:24:00Z",
@@ -17,8 +17,8 @@
       }
     },
     "pstack": {
-      "stars": 26820,
-      "forks": 3074,
+      "stars": 27068,
+      "forks": 2952,
       "openIssues": 816,
       "license": null,
       "archived": false,
@@ -28,9 +28,9 @@
       "lastRelease": null
     },
     "pocock": {
-      "stars": 354309,
-      "forks": 30029,
-      "openIssues": 232,
+      "stars": 355100,
+      "forks": 30059,
+      "openIssues": 233,
       "license": "MIT",
       "archived": false,
       "lastChange": "2026-12-19T08:54:59Z",
@@ -43,9 +43,9 @@
       }
     },
     "addy": {
-      "stars": 126025,
-      "forks": 13132,
-      "openIssues": 121,
+      "stars": 126188,
+      "forks": 13122,
+      "openIssues": 122,
       "license": "MIT",
       "archived": false,
       "lastChange": "2026-12-19T18:46:24Z",
