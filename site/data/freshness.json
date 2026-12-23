@@ -1,25 +1,25 @@
 {
-  "checkedAt": "2026-12-22T12:40:20.139Z",
+  "checkedAt": "2026-12-23T12:17:30.188Z",
   "packs": {
     "gstack": {
-      "stars": 145360,
-      "forks": 21500,
-      "openIssues": 86,
+      "stars": 145495,
+      "forks": 21508,
+      "openIssues": 75,
       "license": "MIT",
       "archived": false,
-      "lastChange": "2026-12-22T08:32:06Z",
+      "lastChange": "2026-12-23T12:06:04Z",
       "lastChangeScope": "whole repo",
-      "lastCommitUrl": "https://github.com/garrytan/gstack/commit/7a96b7f1c4ceb4474318f07cd7f5f41dbb9e4f33",
+      "lastCommitUrl": "https://github.com/garrytan/gstack/commit/3f81f414b70fa3b7937c56b096e81f37b30d0139",
       "lastRelease": {
-        "tag": "v1.113.1.0",
-        "publishedAt": "2026-12-18T21:24:00Z",
-        "url": "https://github.com/garrytan/gstack/releases/tag/v1.113.1.0"
+        "tag": "v1.113.3.0",
+        "publishedAt": "2026-12-22T23:28:05Z",
+        "url": "https://github.com/garrytan/gstack/releases/tag/v1.113.3.0"
       }
     },
     "pstack": {
-      "stars": 27068,
-      "forks": 2952,
-      "openIssues": 816,
+      "stars": 27294,
+      "forks": 2978,
+      "openIssues": 817,
       "license": null,
       "archived": false,
       "lastChange": "2026-12-04T02:00:21Z",
@@ -28,14 +28,14 @@
       "lastRelease": null
     },
     "pocock": {
-      "stars": 355100,
-      "forks": 30059,
+      "stars": 355859,
+      "forks": 30138,
       "openIssues": 233,
       "license": "MIT",
       "archived": false,
-      "lastChange": "2026-12-19T08:54:59Z",
+      "lastChange": "2026-12-23T12:04:23Z",
       "lastChangeScope": "whole repo",
-      "lastCommitUrl": "https://github.com/mattpocock/skills/commit/6634aff3416b6cd9cc6ac825ab68349096ff35eb",
+      "lastCommitUrl": "https://github.com/mattpocock/skills/commit/9ea1c1c10c8cb59cb34d2f9f3c9f20199c144280",
       "lastRelease": {
         "tag": "v1.3.2",
         "publishedAt": "2026-10-29T10:27:41Z",
@@ -43,18 +43,18 @@
       }
     },
     "addy": {
-      "stars": 126188,
-      "forks": 13122,
-      "openIssues": 122,
+      "stars": 126387,
+      "forks": 13147,
+      "openIssues": 114,
       "license": "MIT",
       "archived": false,
-      "lastChange": "2026-12-19T18:46:24Z",
+      "lastChange": "2026-12-22T22:03:08Z",
       "lastChangeScope": "whole repo",
-      "lastCommitUrl": "https://github.com/addyosmani/agent-skills/commit/6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+      "lastCommitUrl": "https://github.com/addyosmani/agent-skills/commit/702dac3bb2282d8c88c003acb15070e21331cd08",
       "lastRelease": {
-        "tag": "0.6.20",
-        "publishedAt": "2026-12-19T18:46:27Z",
-        "url": "https://github.com/addyosmani/agent-skills/releases/tag/0.6.20"
+        "tag": "0.6.21",
+        "publishedAt": "2026-12-22T22:03:10Z",
+        "url": "https://github.com/addyosmani/agent-skills/releases/tag/0.6.21"
       }
     }
   }
