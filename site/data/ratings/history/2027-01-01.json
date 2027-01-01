@@ -1,0 +1,1437 @@
+{
+  "ratedAt": "2027-01-01T15:14:35.484Z",
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "runs": 2,
+  "costUsd": 0.0187,
+  "packCommits": {
+    "gstack": "1ec93813b05036cc3e3d9121818985d8acf0cbfd",
+    "pstack": "6806285baa693aa11896f68bdb1b9d12d54ff779",
+    "pocock": "558baad362af1352fb24c7998d758ba15ed8d581",
+    "addy": "abeb209c43eb9fff62ab078d48c16d8d11d6257c"
+  },
+  "ratings": {
+    "clarify-requirements": {
+      "gstack": {
+        "stars": 3,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "office-hours",
+          "plan-ceo-review",
+          "plan-tune"
+        ],
+        "rationale": "Office-hours and CEO plan review probe an idea's premise, but no dedicated requirements interview.",
+        "delta": -1
+      },
+      "pstack": {
+        "stars": 3,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "sharpen",
+          "in-your-own-words",
+          "interrogate"
+        ],
+        "rationale": "Sharpen and restatement skills deepen a rough idea, but interviewing is indirect.",
+        "delta": -1
+      },
+      "pocock": {
+        "stars": 5,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "grill-me",
+          "grilling",
+          "grill-with-docs"
+        ],
+        "rationale": "Multiple relentless grilling skills dedicated to exposing gaps in a plan or idea.",
+        "delta": 0
+      },
+      "addy": {
+        "stars": 4,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "interview-me",
+          "idea-refine",
+          "doubt-driven-development"
+        ],
+        "rationale": "Dedicated one-question-at-a-time interview plus idea refinement, slightly narrower than pocock's grilling suite.",
+        "delta": 0
+      }
+    },
+    "write-spec": {
+      "gstack": {
+        "stars": 4,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "spec",
+          "plan-eng-review",
+          "autoplan"
+        ],
+        "rationale": "Spec skill writes a clear issue, but it is issue-shaped rather than a full PRD.",
+        "delta": -1
+      },
+      "pstack": {
+        "stars": 2,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "sharpen",
+          "technical-writing",
+          "architect"
+        ],
+        "rationale": "No spec-writing skill; only prompt sharpening and a writing standard touch it.",
+        "delta": -1
+      },
+      "pocock": {
+        "stars": 5,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "to-spec",
+          "grill-with-docs",
+          "to-questionnaire"
+        ],
+        "rationale": "Dedicated synthesis of conversation into a published spec, plus doc-producing grilling.",
+        "delta": 0
+      },
+      "addy": {
+        "stars": 5,
+        "spread": 1,
+        "confidence": "high",
+        "evidence": [
+          "spec-driven-development",
+          "documentation-and-adrs"
+        ],
+        "rationale": "Strong PRD/spec creation skill, though less tied to an issue tracker workflow.",
+        "delta": 0
+      }
+    },
+    "plan-and-breakdown": {
+      "gstack": {
+        "stars": 4,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "autoplan",
+          "plan-eng-review",
+          "spec"
+        ],
+        "rationale": "Planning and plan-review skills exist, but ticket breakdown is not a dedicated skill.",
+        "delta": 0
+      },
+      "pstack": {
+        "stars": 3,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "principle-sequence-verifiable-units",
+          "figure-it-out",
+          "swarm"
+        ],
+        "rationale": "Principles and playbooks sequence work into verifiable units, but no ticket-generation skill.",
+        "delta": 0
+      },
+      "pocock": {
+        "stars": 5,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "to-tickets",
+          "wayfinder",
+          "triage"
+        ],
+        "rationale": "Dedicated tracer-bullet ticket breakdown with blocking edges and large-work wayfinding.",
+        "delta": 0
+      },
+      "addy": {
+        "stars": 4,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "planning-and-task-breakdown",
+          "incremental-implementation"
+        ],
+        "rationale": "Dedicated ordered task breakdown and incremental slicing, but no tracker-published tickets.",
+        "delta": -1
+      }
+    },
+    "architecture-domain-design": {
+      "gstack": {
+        "stars": 3,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "plan-eng-review",
+          "diagram",
+          "design-consultation"
+        ],
+        "rationale": "Plan review and diagrams help, but no dedicated architecture or domain-modeling skill.",
+        "delta": -1
+      },
+      "pstack": {
+        "stars": 5,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "architect",
+          "principle-model-the-domain",
+          "principle-foundational-thinking"
+        ],
+        "rationale": "Dedicated architect skill plus deep principles on domain modeling, types, and structure.",
+        "delta": 0
+      },
+      "pocock": {
+        "stars": 4,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "codebase-design",
+          "domain-modeling",
+          "improve-codebase-architecture"
+        ],
+        "rationale": "Strong module-interface and domain-model skills, narrower on data models and system structure.",
+        "delta": -1
+      },
+      "addy": {
+        "stars": 3,
+        "spread": 1,
+        "confidence": "high",
+        "evidence": [
+          "api-and-interface-design",
+          "spec-driven-development"
+        ],
+        "rationale": "Interface design guidance exists, but no dedicated architecture or domain-modeling skill.",
+        "delta": 0
+      }
+    },
+    "implement-feature": {
+      "gstack": {
+        "stars": 2,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "build-check",
+          "gstack-ship"
+        ],
+        "rationale": "Focuses on checks and shipping rather than writing feature code from a spec.",
+        "delta": -1
+      },
+      "pstack": {
+        "stars": 2,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "figure-it-out",
+          "tdd",
+          "architect"
+        ],
+        "rationale": "Mostly principles and playbooks; implementation is guided indirectly rather than dedicated.",
+        "delta": -1
+      },
+      "pocock": {
+        "stars": 5,
+        "spread": 1,
+        "confidence": "high",
+        "evidence": [
+          "implement",
+          "implement-spec"
+        ],
+        "rationale": "Dedicated skills to implement a spec or ticket set in code.",
+        "delta": 0
+      },
+      "addy": {
+        "stars": 4,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "incremental-implementation",
+          "spec-driven-development",
+          "source-driven-development"
+        ],
+        "rationale": "Dedicated incremental implementation in thin verifiable slices, grounded in specs and docs.",
+        "delta": 0
+      }
+    },
+    "ui-design-build": {
+      "gstack": {
+        "stars": 5,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "design-html",
+          "design-shotgun",
+          "design-motion"
+        ],
+        "rationale": "Broad dedicated design suite: systems, variants, HTML builds, motion, and iOS guidelines.",
+        "delta": 0
+      },
+      "pstack": {
+        "stars": 2,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "make-bot-ui",
+          "principle-exhaust-the-design-space"
+        ],
+        "rationale": "Only a bot-UI builder and a prototype-comparison principle touch frontend design.",
+        "delta": 0
+      },
+      "pocock": {
+        "stars": 2,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "prototype"
+        ],
+        "rationale": "A throwaway prototype skill can explore UI, but nothing dedicated to building interfaces.",
+        "delta": 0
+      },
+      "addy": {
+        "stars": 4,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "frontend-ui-engineering",
+          "accessibility-engineering"
+        ],
+        "rationale": "Dedicated production frontend build skill covering responsive, accessible interfaces.",
+        "delta": 0
+      }
+    },
+    "accessibility": {
+      "gstack": {
+        "stars": 1,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "ios-design-guidelines"
+        ],
+        "rationale": "Apple design guidelines touch accessibility only indirectly; no WCAG audit skill.",
+        "delta": 0
+      },
+      "pstack": {
+        "stars": 0,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [],
+        "rationale": "No accessibility-related skills.",
+        "delta": 0
+      },
+      "pocock": {
+        "stars": 0,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [],
+        "rationale": "No accessibility-related skills.",
+        "delta": 0
+      },
+      "addy": {
+        "stars": 5,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "accessibility-engineering",
+          "frontend-ui-engineering"
+        ],
+        "rationale": "Dedicated WCAG 2.2 AA audit and remediation skill with axe-core tooling.",
+        "delta": 0
+      }
+    },
+    "refactor-simplify": {
+      "gstack": {
+        "stars": 4,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "complexity-killer",
+          "deslop-shared-libs",
+          "modernize"
+        ],
+        "rationale": "Dedicated simplification ranking and deduplication skills, though read-only and scoped.",
+        "delta": 0
+      },
+      "pstack": {
+        "stars": 5,
+        "spread": 1,
+        "confidence": "high",
+        "evidence": [
+          "principle-laziness-protocol",
+          "principle-subtract-before-you-add",
+          "no-comments"
+        ],
+        "rationale": "Strong principles and audits pushing deletion and smallest-change refactors.",
+        "delta": 1
+      },
+      "pocock": {
+        "stars": 3,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "codebase-design",
+          "improve-codebase-architecture"
+        ],
+        "rationale": "Architecture-deepening skills help refactors but are not general simplification tools.",
+        "delta": 0
+      },
+      "addy": {
+        "stars": 5,
+        "spread": 1,
+        "confidence": "high",
+        "evidence": [
+          "code-simplification",
+          "code-review-and-quality"
+        ],
+        "rationale": "Dedicated behavior-preserving simplification skill for clarity and maintainability.",
+        "delta": 0
+      }
+    },
+    "api-interface-design": {
+      "gstack": {
+        "stars": 3,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "plan-devex-review",
+          "digital-twin"
+        ],
+        "rationale": "Developer-experience plan review covers API/CLI/SDK usability, but not contract design directly.",
+        "delta": 1
+      },
+      "pstack": {
+        "stars": 3,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "principle-boundary-discipline",
+          "principle-type-system-discipline",
+          "architect"
+        ],
+        "rationale": "Principles on boundaries and types inform interface design without a dedicated API skill.",
+        "delta": 0
+      },
+      "pocock": {
+        "stars": 3,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "codebase-design",
+          "domain-modeling"
+        ],
+        "rationale": "Deep-module interface vocabulary applies, but no endpoint or contract design skill.",
+        "delta": 0
+      },
+      "addy": {
+        "stars": 5,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "api-and-interface-design",
+          "source-driven-development"
+        ],
+        "rationale": "Dedicated skill for stable REST/GraphQL contracts and module boundaries.",
+        "delta": 0
+      }
+    },
+    "unit-testing-tdd": {
+      "gstack": {
+        "stars": 2,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "test-audit",
+          "build-check"
+        ],
+        "rationale": "Audits low-value tests and runs checks, but no TDD or test-writing skill.",
+        "delta": -1
+      },
+      "pstack": {
+        "stars": 4,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "tdd",
+          "principle-test-behavior-not-implementation",
+          "create-formal-verification-skill"
+        ],
+        "rationale": "TDD skill plus behavior-testing principle and formal verification generation.",
+        "delta": 0
+      },
+      "pocock": {
+        "stars": 4,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "tdd"
+        ],
+        "rationale": "Dedicated red-green-refactor TDD skill including integration tests.",
+        "delta": -1
+      },
+      "addy": {
+        "stars": 5,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "test-driven-development",
+          "constraint-driven-development"
+        ],
+        "rationale": "Dedicated TDD loop skill plus quality-bar contracts enforcing test thresholds.",
+        "delta": 0
+      }
+    },
+    "browser-qa": {
+      "gstack": {
+        "stars": 5,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "browse",
+          "ios-qa",
+          "setup-browser-cookies"
+        ],
+        "rationale": "Dedicated real-browser and live-device QA skills with cookie import and screenshots.",
+        "delta": 0
+      },
+      "pstack": {
+        "stars": 3,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "create-verification-skill",
+          "maintain-verification-skill"
+        ],
+        "rationale": "Generates project-local skills that drive the app like a user, but indirectly.",
+        "delta": 0
+      },
+      "pocock": {
+        "stars": 0,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [],
+        "rationale": "No browser QA skills.",
+        "delta": 0
+      },
+      "addy": {
+        "stars": 4,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "browser-testing-with-devtools"
+        ],
+        "rationale": "Dedicated real-browser testing via Chrome DevTools MCP for DOM, console, and network.",
+        "delta": 0
+      }
+    },
+    "debugging": {
+      "gstack": {
+        "stars": 3,
+        "spread": 1,
+        "confidence": "high",
+        "evidence": [
+          "health",
+          "ios-fix",
+          "build-check"
+        ],
+        "rationale": "Health dashboard and iOS bug fixer help, but no general root-cause diagnosis skill.",
+        "delta": 0
+      },
+      "pstack": {
+        "stars": 4,
+        "spread": 1,
+        "confidence": "high",
+        "evidence": [
+          "principle-fix-root-causes",
+          "figure-it-out",
+          "how"
+        ],
+        "rationale": "Root-cause principle and investigation playbook guide debugging without a dedicated loop.",
+        "delta": 0
+      },
+      "pocock": {
+        "stars": 5,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "diagnosing-bugs"
+        ],
+        "rationale": "Dedicated diagnosis loop for hard bugs and performance regressions.",
+        "delta": 0
+      },
+      "addy": {
+        "stars": 4,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "debugging-and-error-recovery",
+          "observability-and-instrumentation"
+        ],
+        "rationale": "Dedicated systematic root-cause debugging skill plus instrumentation for evidence.",
+        "delta": -1
+      }
+    },
+    "code-review": {
+      "gstack": {
+        "stars": 5,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "review",
+          "codex",
+          "autoplan"
+        ],
+        "rationale": "Dedicated diff review plus cross-model second opinion and multi-role plan review.",
+        "delta": 0
+      },
+      "pstack": {
+        "stars": 4,
+        "spread": 1,
+        "confidence": "high",
+        "evidence": [
+          "interrogate",
+          "correct",
+          "no-comments"
+        ],
+        "rationale": "Adversarial multi-model review and recurring-mistake correction, but no plain diff review skill.",
+        "delta": 0
+      },
+      "pocock": {
+        "stars": 4,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "code-review",
+          "grilling"
+        ],
+        "rationale": "Dedicated two-axis review against standards and spec, plus grilling.",
+        "delta": -1
+      },
+      "addy": {
+        "stars": 4,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "code-review-and-quality",
+          "doubt-driven-development"
+        ],
+        "rationale": "Dedicated multi-axis code review plus adversarial fresh-context review of decisions.",
+        "delta": -1
+      }
+    },
+    "security": {
+      "gstack": {
+        "stars": 1,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "guard",
+          "careful"
+        ],
+        "rationale": "Safety guardrails target destructive commands, not vulnerability auditing.",
+        "delta": -1
+      },
+      "pstack": {
+        "stars": 2,
+        "spread": 1,
+        "confidence": "high",
+        "evidence": [
+          "principle-boundary-discipline"
+        ],
+        "rationale": "Boundary-validation principle is only tangentially security-related.",
+        "delta": 0
+      },
+      "pocock": {
+        "stars": 0,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [],
+        "rationale": "No security skills.",
+        "delta": -1
+      },
+      "addy": {
+        "stars": 5,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "security-and-hardening",
+          "constraint-driven-development"
+        ],
+        "rationale": "Dedicated hardening skill for input handling, auth, storage, and vulnerability auditing.",
+        "delta": 0
+      }
+    },
+    "performance": {
+      "gstack": {
+        "stars": 5,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "benchmark",
+          "ci-audit",
+          "benchmark-models"
+        ],
+        "rationale": "Dedicated benchmarking, slow-code hunting, and CI speed auditing skills.",
+        "delta": 1
+      },
+      "pstack": {
+        "stars": 3,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "benchmark-checklist",
+          "principle-explain-the-number"
+        ],
+        "rationale": "Vets performance measurements rigorously but does not profile or optimize code.",
+        "delta": -1
+      },
+      "pocock": {
+        "stars": 2,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "diagnosing-bugs"
+        ],
+        "rationale": "Diagnosis loop covers performance regressions only as one case.",
+        "delta": -1
+      },
+      "addy": {
+        "stars": 4,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "performance-optimization",
+          "observability-and-instrumentation"
+        ],
+        "rationale": "Dedicated optimization across frontend, backend, queries, and Core Web Vitals.",
+        "delta": -1
+      }
+    },
+    "ci-cd-deploy": {
+      "gstack": {
+        "stars": 5,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "land-and-deploy",
+          "canary",
+          "setup-deploy"
+        ],
+        "rationale": "Dedicated deploy setup, merge-and-release, canary monitoring, and CI auditing.",
+        "delta": 0
+      },
+      "pstack": {
+        "stars": 1,
+        "spread": 1,
+        "confidence": "high",
+        "evidence": [
+          "principle-make-operations-idempotent"
+        ],
+        "rationale": "Idempotency principle touches deploy safety but no pipeline or release skills.",
+        "delta": 0
+      },
+      "pocock": {
+        "stars": 0,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [],
+        "rationale": "No CI/CD or deployment skills.",
+        "delta": -1
+      },
+      "addy": {
+        "stars": 4,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "ci-cd-and-automation",
+          "shipping-and-launch"
+        ],
+        "rationale": "Dedicated pipeline automation and pre-launch checklist skills.",
+        "delta": -1
+      }
+    },
+    "git-pr-workflow": {
+      "gstack": {
+        "stars": 5,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "gstack-ship",
+          "merge-queue",
+          "landing-report"
+        ],
+        "rationale": "Dedicated PR creation, merge queue ranking, and version-collision reporting.",
+        "delta": 0
+      },
+      "pstack": {
+        "stars": 2,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "principle-sequence-verifiable-units"
+        ],
+        "rationale": "Commit/PR stacking guidance appears only inside a sequencing principle.",
+        "delta": 0
+      },
+      "pocock": {
+        "stars": 3,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "pr",
+          "triage"
+        ],
+        "rationale": "Dedicated PR body writing and issue triage, but no commit or branch hygiene skill.",
+        "delta": -1
+      },
+      "addy": {
+        "stars": 4,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "git-workflow-and-versioning"
+        ],
+        "rationale": "Dedicated branching, atomic commit splitting, and conflict resolution skill.",
+        "delta": -1
+      }
+    },
+    "migrations-deprecation": {
+      "gstack": {
+        "stars": 4,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "port",
+          "modernize"
+        ],
+        "rationale": "Dedicated capped migration slices with drift checks, plus old-PR modernization.",
+        "delta": 0
+      },
+      "pstack": {
+        "stars": 4,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "principle-migrate-callers-then-delete-legacy-apis",
+          "principle-outcome-oriented-execution",
+          "figure-it-out"
+        ],
+        "rationale": "Strong migration principles and a large-migration playbook, but no dedicated migration skill.",
+        "delta": 0
+      },
+      "pocock": {
+        "stars": 0,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [],
+        "rationale": "No migration or deprecation skills.",
+        "delta": -1
+      },
+      "addy": {
+        "stars": 5,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "deprecation-and-migration",
+          "incremental-implementation"
+        ],
+        "rationale": "Dedicated skill for retiring systems, migrating users, and schema changes in production.",
+        "delta": 0
+      }
+    },
+    "docs-writing": {
+      "gstack": {
+        "stars": 4,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "document-generate",
+          "document-release",
+          "diagram"
+        ],
+        "rationale": "Dedicated doc generation and post-change doc correction, plus diagram output.",
+        "delta": 0
+      },
+      "pstack": {
+        "stars": 5,
+        "spread": 1,
+        "confidence": "high",
+        "evidence": [
+          "technical-writing",
+          "unslop",
+          "why"
+        ],
+        "rationale": "Layered technical-writing standard and prose cleanup, but no doc generation workflow.",
+        "delta": 0
+      },
+      "pocock": {
+        "stars": 3,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "domain-modeling",
+          "writing-for-agents",
+          "research"
+        ],
+        "rationale": "Glossary/ADR and agent-doc writing, narrower on general user-facing docs.",
+        "delta": -1
+      },
+      "addy": {
+        "stars": 4,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "documentation-and-adrs",
+          "source-driven-development"
+        ],
+        "rationale": "Dedicated ADR recording and documentation-drift detection skill.",
+        "delta": -1
+      }
+    },
+    "parallel-multi-agent": {
+      "gstack": {
+        "stars": 5,
+        "spread": 1,
+        "confidence": "high",
+        "evidence": [
+          "captain",
+          "benchmark-models",
+          "pair-agent"
+        ],
+        "rationale": "Crew orchestration with spending limits and cross-model comparison, but fewer fan-out primitives.",
+        "delta": 0
+      },
+      "pstack": {
+        "stars": 5,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "swarm",
+          "arena",
+          "setup-pstack"
+        ],
+        "rationale": "Dedicated parallel fan-out, candidate arena grafting, and per-role model configuration.",
+        "delta": 0
+      },
+      "pocock": {
+        "stars": 0,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [],
+        "rationale": "No multi-agent or parallel execution skills.",
+        "delta": -1
+      },
+      "addy": {
+        "stars": 1,
+        "spread": 2,
+        "confidence": "low",
+        "evidence": [
+          "doubt-driven-development"
+        ],
+        "rationale": "No multi-agent orchestration skills.",
+        "delta": -1
+      }
+    },
+    "destructive-command-guardrails": {
+      "gstack": {
+        "stars": 5,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "careful",
+          "guard",
+          "freeze"
+        ],
+        "rationale": "Dedicated destructive-command warnings plus directory-scoped edit locking.",
+        "delta": 0
+      },
+      "pstack": {
+        "stars": 1,
+        "spread": 1,
+        "confidence": "high",
+        "evidence": [
+          "principle-never-block-on-the-human"
+        ],
+        "rationale": "No safety guardrail skills.",
+        "delta": 0
+      },
+      "pocock": {
+        "stars": 0,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [],
+        "rationale": "No safety guardrail skills.",
+        "delta": 0
+      },
+      "addy": {
+        "stars": 0,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [],
+        "rationale": "No safety guardrail skills.",
+        "delta": 0
+      }
+    },
+    "anti-excuse-discipline": {
+      "gstack": {
+        "stars": 3,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "build-check",
+          "health",
+          "review"
+        ],
+        "rationale": "Forces CI-equivalent checks green, but no explicit anti-hand-waving discipline skill.",
+        "delta": -1
+      },
+      "pstack": {
+        "stars": 5,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "principle-prove-it-works",
+          "show-me-your-work",
+          "principle-attack-the-premise"
+        ],
+        "rationale": "Dedicated principles requiring real artifacts, premise testing, and a decision trail.",
+        "delta": 0
+      },
+      "pocock": {
+        "stars": 1,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "grilling",
+          "tdd"
+        ],
+        "rationale": "Grilling challenges thinking but does not enforce verified completion.",
+        "delta": 0
+      },
+      "addy": {
+        "stars": 4,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "constraint-driven-development",
+          "doubt-driven-development",
+          "test-driven-development"
+        ],
+        "rationale": "Quality-bar contracts and adversarial review stop agents lowering the bar quietly.",
+        "delta": 0
+      }
+    },
+    "context-memory": {
+      "gstack": {
+        "stars": 5,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "context-save",
+          "context-restore",
+          "learn"
+        ],
+        "rationale": "Dedicated save/restore of working context plus persistent project learnings.",
+        "delta": 0
+      },
+      "pstack": {
+        "stars": 4,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "recall",
+          "ketchup",
+          "principle-guard-the-context-window"
+        ],
+        "rationale": "Context reconstruction and catch-up skills, plus a context-window routing principle.",
+        "delta": -1
+      },
+      "pocock": {
+        "stars": 4,
+        "spread": 1,
+        "confidence": "high",
+        "evidence": [
+          "handoff"
+        ],
+        "rationale": "Single dedicated handoff compaction skill, narrower than full save/restore.",
+        "delta": 0
+      },
+      "addy": {
+        "stars": 3,
+        "spread": 0,
+        "confidence": "high",
+        "evidence": [
+          "context-engineering"
+        ],
+        "rationale": "Dedicated context setup and rules-file configuration, but no session handoff skill.",
+        "delta": -1
+      }
+    }
+  },
+  "changes": [
+    {
+      "useCase": "clarify-requirements",
+      "pack": "gstack",
+      "from": 4,
+      "to": 3
+    },
+    {
+      "useCase": "clarify-requirements",
+      "pack": "pstack",
+      "from": 4,
+      "to": 3
+    },
+    {
+      "useCase": "write-spec",
+      "pack": "gstack",
+      "from": 5,
+      "to": 4
+    },
+    {
+      "useCase": "write-spec",
+      "pack": "pstack",
+      "from": 3,
+      "to": 2
+    },
+    {
+      "useCase": "plan-and-breakdown",
+      "pack": "addy",
+      "from": 5,
+      "to": 4
+    },
+    {
+      "useCase": "architecture-domain-design",
+      "pack": "gstack",
+      "from": 4,
+      "to": 3
+    },
+    {
+      "useCase": "architecture-domain-design",
+      "pack": "pocock",
+      "from": 5,
+      "to": 4
+    },
+    {
+      "useCase": "implement-feature",
+      "pack": "gstack",
+      "from": 3,
+      "to": 2
+    },
+    {
+      "useCase": "implement-feature",
+      "pack": "pstack",
+      "from": 3,
+      "to": 2
+    },
+    {
+      "useCase": "refactor-simplify",
+      "pack": "pstack",
+      "from": 4,
+      "to": 5
+    },
+    {
+      "useCase": "api-interface-design",
+      "pack": "gstack",
+      "from": 2,
+      "to": 3
+    },
+    {
+      "useCase": "unit-testing-tdd",
+      "pack": "gstack",
+      "from": 3,
+      "to": 2
+    },
+    {
+      "useCase": "unit-testing-tdd",
+      "pack": "pocock",
+      "from": 5,
+      "to": 4
+    },
+    {
+      "useCase": "debugging",
+      "pack": "addy",
+      "from": 5,
+      "to": 4
+    },
+    {
+      "useCase": "code-review",
+      "pack": "pocock",
+      "from": 5,
+      "to": 4
+    },
+    {
+      "useCase": "code-review",
+      "pack": "addy",
+      "from": 5,
+      "to": 4
+    },
+    {
+      "useCase": "security",
+      "pack": "gstack",
+      "from": 2,
+      "to": 1
+    },
+    {
+      "useCase": "security",
+      "pack": "pocock",
+      "from": 1,
+      "to": 0
+    },
+    {
+      "useCase": "performance",
+      "pack": "gstack",
+      "from": 4,
+      "to": 5
+    },
+    {
+      "useCase": "performance",
+      "pack": "pstack",
+      "from": 4,
+      "to": 3
+    },
+    {
+      "useCase": "performance",
+      "pack": "pocock",
+      "from": 3,
+      "to": 2
+    },
+    {
+      "useCase": "performance",
+      "pack": "addy",
+      "from": 5,
+      "to": 4
+    },
+    {
+      "useCase": "ci-cd-deploy",
+      "pack": "pocock",
+      "from": 1,
+      "to": 0
+    },
+    {
+      "useCase": "ci-cd-deploy",
+      "pack": "addy",
+      "from": 5,
+      "to": 4
+    },
+    {
+      "useCase": "git-pr-workflow",
+      "pack": "pocock",
+      "from": 4,
+      "to": 3
+    },
+    {
+      "useCase": "git-pr-workflow",
+      "pack": "addy",
+      "from": 5,
+      "to": 4
+    },
+    {
+      "useCase": "migrations-deprecation",
+      "pack": "pocock",
+      "from": 1,
+      "to": 0
+    },
+    {
+      "useCase": "docs-writing",
+      "pack": "pocock",
+      "from": 4,
+      "to": 3
+    },
+    {
+      "useCase": "docs-writing",
+      "pack": "addy",
+      "from": 5,
+      "to": 4
+    },
+    {
+      "useCase": "parallel-multi-agent",
+      "pack": "pocock",
+      "from": 1,
+      "to": 0
+    },
+    {
+      "useCase": "parallel-multi-agent",
+      "pack": "addy",
+      "from": 2,
+      "to": 1
+    },
+    {
+      "useCase": "anti-excuse-discipline",
+      "pack": "gstack",
+      "from": 4,
+      "to": 3
+    },
+    {
+      "useCase": "context-memory",
+      "pack": "pstack",
+      "from": 5,
+      "to": 4
+    },
+    {
+      "useCase": "context-memory",
+      "pack": "addy",
+      "from": 4,
+      "to": 3
+    }
+  ],
+  "signature": {
+    "gstack": [
+      {
+        "skill": "benchmark-models",
+        "useCases": [
+          "performance",
+          "parallel-multi-agent"
+        ]
+      },
+      {
+        "skill": "autoplan",
+        "useCases": [
+          "code-review"
+        ]
+      },
+      {
+        "skill": "benchmark",
+        "useCases": [
+          "performance"
+        ]
+      },
+      {
+        "skill": "browse",
+        "useCases": [
+          "browser-qa"
+        ]
+      },
+      {
+        "skill": "canary",
+        "useCases": [
+          "ci-cd-deploy"
+        ]
+      }
+    ],
+    "pstack": [
+      {
+        "skill": "architect",
+        "useCases": [
+          "architecture-domain-design"
+        ]
+      },
+      {
+        "skill": "arena",
+        "useCases": [
+          "parallel-multi-agent"
+        ]
+      },
+      {
+        "skill": "no-comments",
+        "useCases": [
+          "refactor-simplify"
+        ]
+      },
+      {
+        "skill": "principle-attack-the-premise",
+        "useCases": [
+          "anti-excuse-discipline"
+        ]
+      },
+      {
+        "skill": "principle-foundational-thinking",
+        "useCases": [
+          "architecture-domain-design"
+        ]
+      }
+    ],
+    "pocock": [
+      {
+        "skill": "grill-with-docs",
+        "useCases": [
+          "clarify-requirements",
+          "write-spec"
+        ]
+      },
+      {
+        "skill": "diagnosing-bugs",
+        "useCases": [
+          "debugging"
+        ]
+      },
+      {
+        "skill": "grill-me",
+        "useCases": [
+          "clarify-requirements"
+        ]
+      },
+      {
+        "skill": "grilling",
+        "useCases": [
+          "clarify-requirements"
+        ]
+      },
+      {
+        "skill": "implement",
+        "useCases": [
+          "implement-feature"
+        ]
+      }
+    ],
+    "addy": [
+      {
+        "skill": "constraint-driven-development",
+        "useCases": [
+          "unit-testing-tdd",
+          "security"
+        ]
+      },
+      {
+        "skill": "accessibility-engineering",
+        "useCases": [
+          "accessibility"
+        ]
+      },
+      {
+        "skill": "api-and-interface-design",
+        "useCases": [
+          "api-interface-design"
+        ]
+      },
+      {
+        "skill": "code-review-and-quality",
+        "useCases": [
+          "refactor-simplify"
+        ]
+      },
+      {
+        "skill": "code-simplification",
+        "useCases": [
+          "refactor-simplify"
+        ]
+      }
+    ]
+  },
+  "suggestedUseCases": [
+    {
+      "id": "skill-authoring",
+      "label": "Authoring and tuning agent skills",
+      "why": "Packs include dedicated skills for writing, slimming, and personalizing skills and rules files."
+    },
+    {
+      "id": "formal-verification",
+      "label": "Formal verification and modeling",
+      "why": "TLA+/Lean model checking and generated project-local formal verification skills are uncovered."
+    },
+    {
+      "id": "observability-instrumentation",
+      "label": "Observability and instrumentation",
+      "why": "Logging, metrics, tracing, and alerting guidance appears but no use case covers it."
+    },
+    {
+      "id": "research-sourcing",
+      "label": "Research and source grounding",
+      "why": "Skills for primary-source research, doc-grounded decisions, and web scraping are unaddressed."
+    },
+    {
+      "id": "ios-development",
+      "label": "iOS app development and QA",
+      "why": "A full set of iOS design, QA, and bug-fixing skills has no matching use case."
+    }
+  ]
+}
